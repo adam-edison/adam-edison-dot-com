@@ -3,6 +3,7 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { CommandPaletteProvider } from '@/features/navigation/CommandPaletteContext';
 import { tools } from '@/features/home/tool-data';
+import { experiences } from '@/features/resume/resume-data';
 import About from '@/pages/about';
 import Contact from '@/pages/contact';
 import HomePage from '@/pages/index';
@@ -77,6 +78,13 @@ describe('site pages', () => {
     renderPage(Resume);
 
     expect(screen.getByRole('link', { name: 'Download PDF' })).toHaveAttribute('href', '/adam-edison-resume.pdf');
+  });
+
+  it('groups the resume bullets under project headings', () => {
+    renderPage(Resume);
+
+    const projectNames = screen.getAllByRole('heading', { level: 4 }).map((heading) => heading.textContent);
+    expect(projectNames).toEqual(experiences.flatMap(({ projects }) => projects.map(({ name }) => name)));
   });
 
   it('shows the job search details on the contact page', () => {

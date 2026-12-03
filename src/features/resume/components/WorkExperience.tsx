@@ -9,7 +9,7 @@ export function WorkExperience({ experiences }: WorkExperienceProps) {
   return (
     <section className="mb-16">
       <h2 className="text-2xl font-bold mb-8 text-blue-400">Work Experience</h2>
-      <div className="space-y-12">
+      <div className="space-y-16">
         {experiences.map((exp, index) => (
           <ExperienceItem key={index} experience={exp} isLast={index === experiences.length - 1} />
         ))}

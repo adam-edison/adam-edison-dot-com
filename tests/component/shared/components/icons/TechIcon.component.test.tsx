@@ -1,6 +1,6 @@
 import { render } from '@testing-library/react';
 import { describe, expect, it } from 'vitest';
-import { experiences, skills } from '@/features/resume/resume-data';
+import { experiences, personalProjects, skills } from '@/features/resume/resume-data';
 import { TechIcon } from '@/shared/components/icons/TechIcon';
 
 function iconHtml(name: string): string {
@@ -15,7 +15,7 @@ function iconFill(name: string): string | null | undefined {
 
 describe('TechIcon', () => {
   it('shows an icon for each technology on the resume', () => {
-    const jobTechnologies = experiences.flatMap((experience) => experience.technologies);
+    const jobTechnologies = [...experiences, ...personalProjects].flatMap(({ technologies }) => technologies);
     const names = [...new Set([...jobTechnologies, ...Object.values(skills).flat()])];
     const fallback = iconHtml('A technology without an icon');
 
