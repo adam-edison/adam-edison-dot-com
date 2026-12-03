@@ -55,6 +55,7 @@ import {
   siTypescript,
   siVercel,
   siVitest,
+  siXstate,
   siZod
 } from 'simple-icons';
 
@@ -120,6 +121,7 @@ export const brandIcons: Record<string, SimpleIcon> = {
   TypeScript: siTypescript,
   Vercel: siVercel,
   Vitest: siVitest,
+  XState: siXstate,
   Zod: siZod,
   jQuery: siJquery
 };

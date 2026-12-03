@@ -21,7 +21,7 @@
           "bullets": [
             "Designed, coded, and deployed the entire app solo, and use it every day",
             "Prototyped the spoken prompts in 2025 with Next.js, SQLite, the Google Calendar API, and the Google Journey TTS API",
-            "Moved speech to Kokoro, which runs on the user's own device, in an Expo and React Native app for the web with Workbox for offline use",
+            "Moved speech to Kokoro, which runs on the user's own device, in an Expo and React Native web app with XState for client state and Workbox for offline use",
             "Designed a contract-first TypeScript API with oRPC, OpenAPI, and Zod on Node.js and Express, with Awilix dependency injection and rate limiting",
             "Stored data in PostgreSQL through Drizzle ORM migrations, with row-level security, Better Auth sign-in, and encrypted hourly backups on Docker Compose",
             "Tested with Vitest, Jest, React Native Testing Library, Supertest, Testcontainers, Playwright, and Maestro, with every pull request checked in GitHub Actions",
@@ -81,6 +81,7 @@
         "CSS",
         "Expo",
         "React Native",
+        "XState",
         "Next.js",
         "Google Journey TTS API",
         "Google Calendar API",
