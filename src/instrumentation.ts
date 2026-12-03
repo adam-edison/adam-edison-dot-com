@@ -1,4 +1,5 @@
 import * as Sentry from '@sentry/nextjs';
+import { sentryDataCollection } from '@/shared/observability/sentryDataCollection';
 import { shouldInitSentry } from '@/shared/observability/shouldInitSentry';
 
 const supportedRuntimes = new Set(['nodejs', 'edge']);
@@ -20,8 +21,7 @@ export async function register() {
     dsn,
     environment: resolveSentryEnvironment(),
     tracesSampleRate: 1.0,
-    sendDefaultPii: false,
-    enableLogs: true
+    dataCollection: sentryDataCollection
   });
 }
 

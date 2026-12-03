@@ -106,7 +106,7 @@ describe('TurnstileClient', () => {
         json: async () => {
           throw new SyntaxError('Unexpected token < in JSON at position 0');
         }
-      } as Response);
+      });
       const client = buildClient();
       const result = await client.verifyToken('valid-token');
       assert(!result.success);
