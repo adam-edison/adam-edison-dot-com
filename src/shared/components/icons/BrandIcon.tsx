@@ -1,8 +1,10 @@
 import type { SimpleIcon } from 'simple-icons';
 import { logoColor } from './logo-color';
 
+export type BrandLogo = Pick<SimpleIcon, 'path' | 'hex'>;
+
 interface BrandIconProps {
-  icon: SimpleIcon;
+  icon: BrandLogo;
   className: string;
 }
 

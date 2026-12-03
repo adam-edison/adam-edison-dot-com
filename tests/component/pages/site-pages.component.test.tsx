@@ -1,15 +1,20 @@
 import type { ComponentType } from 'react';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { CommandPaletteProvider } from '@/features/navigation/CommandPaletteContext';
+import { tools } from '@/features/home/tool-data';
 import About from '@/pages/about';
 import Contact from '@/pages/contact';
-import Home from '@/pages/index';
+import HomePage from '@/pages/index';
 import Projects from '@/pages/projects';
 import GazeMouseGrid from '@/pages/projects/gaze-mouse-grid';
 import Resume from '@/pages/resume';
 
 vi.mock('next/router', () => ({ useRouter: () => ({ push: vi.fn() }) }));
+
+function Home() {
+  return <HomePage tools={tools} />;
+}
 
 function renderPage(Page: ComponentType) {
   return render(
@@ -37,6 +42,26 @@ describe('site pages', () => {
     renderPage(Home);
 
     expect(screen.getByRole('link', { name: 'See my projects' })).toHaveAttribute('href', '/projects');
+  });
+
+  it('links the home page to the project, the resume, the story, and the contact form', () => {
+    renderPage(Home);
+
+    const linkNames = ['Read how I built it', 'Read my resume', 'Read my story', 'Send me a message'];
+    const links = linkNames.map((name) => screen.getByRole('link', { name }).getAttribute('href'));
+    expect(links).toEqual(['/projects/gaze-mouse-grid', '/resume', '/about', '/contact']);
+  });
+
+  it('loads the demo video on the home page after a click', () => {
+    renderPage(Home);
+    expect(screen.queryByTitle('Gaze Mouse Grid demo video')).not.toBeInTheDocument();
+
+    fireEvent.click(screen.getByRole('button', { name: 'Play Gaze Mouse Grid demo video' }));
+
+    expect(screen.getByTitle('Gaze Mouse Grid demo video')).toHaveAttribute(
+      'src',
+      'https://www.youtube-nocookie.com/embed/0RdPpYgEkDo?autoplay=1'
+    );
   });
 
   it('plays the demo video on the gaze grid page', () => {
