@@ -1,11 +1,10 @@
-export interface Result {
+export interface Statistic {
   value: string;
-  description: string;
-  company: string;
+  label: string;
 }
 
-export const results: Result[] = [
-  { value: '90%', description: 'less website checkout time', company: 'Kasa Living' },
-  { value: '20%', description: 'increase in annual recurring revenue for Q2 2025', company: 'Trust & Will' },
-  { value: '$10K', description: 'saved each month on logging', company: 'Curastory' }
+export const statistics: Statistic[] = [
+  { value: '10+', label: 'years in software' },
+  { value: '6', label: 'industries worked in' },
+  { value: '11', label: 'third-party APIs integrated' }
 ];

@@ -5,7 +5,7 @@ import { ContactPrompt } from '@/features/home/components/ContactPrompt';
 import { FadeIn } from '@/features/home/components/FadeIn';
 import { FeaturedProject } from '@/features/home/components/FeaturedProject';
 import { HomeIntro } from '@/features/home/components/HomeIntro';
-import { Results } from '@/features/home/components/Results';
+import { Statistics } from '@/features/home/components/Statistics';
 import { Tools } from '@/features/home/components/Tools';
 import { tools } from '@/features/home/tool-data';
 import type { Tool } from '@/features/home/tool-data';
@@ -34,7 +34,7 @@ export default function Home({ tools }: HomeProps) {
           <FeaturedProject />
         </FadeIn>
         <FadeIn>
-          <Results />
+          <Statistics />
         </FadeIn>
         <FadeIn>
           <Tools tools={tools} />

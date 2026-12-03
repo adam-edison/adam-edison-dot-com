@@ -7,13 +7,7 @@ async function wrapperOpacity(heading: Locator): Promise<string> {
   });
 }
 
-const sectionHeadings = [
-  'Gaze Mouse Grid',
-  'Results from my work',
-  'Tools I work with',
-  'About me',
-  'Open to new roles'
-];
+const sectionHeadings = ['Gaze Mouse Grid', 'My experience', 'Tools I work with', 'About me', 'Open to new roles'];
 
 test.describe('Home page', () => {
   test('should show each section after the visitor scrolls to the section', async ({ page }) => {
