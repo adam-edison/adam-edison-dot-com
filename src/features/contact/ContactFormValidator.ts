@@ -88,7 +88,7 @@ export class ContactFormValidator {
 
     const issueDetails = result.error.issues.map((i) => `${i.path.join('.')}: ${i.message}`).join(', ');
     const errorMessage = `Form validation failed: ${issueDetails}`;
-    const options = { internalMessage: errorMessage, details: result.error.errors };
+    const options = { internalMessage: errorMessage, details: result.error.issues };
     const validationError = new ValidationError(errorMessage, options);
 
     return Result.failure(validationError);
