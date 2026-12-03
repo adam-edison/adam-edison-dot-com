@@ -13,7 +13,7 @@ export function ContactInfo() {
             />
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
           </svg>
-          <span>Remote (Available Worldwide)</span>
+          <span>Remote (within the United States)</span>
         </div>
         <div className="flex items-center text-gray-300">
           <svg className="w-5 h-5 mr-3 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -24,7 +24,7 @@ export function ContactInfo() {
               d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
             />
           </svg>
-          <span>Usually responds within 24 hours</span>
+          <span>Usually responds within 48 hours</span>
         </div>
         <div className="flex items-center text-gray-300">
           <svg className="w-5 h-5 mr-3 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -35,7 +35,7 @@ export function ContactInfo() {
               d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2-2v2m8 0V6a2 2 0 012 2v6a2 2 0 01-2 2H8a2 2 0 01-2-2V8a2 2 0 012-2V6"
             />
           </svg>
-          <span>Available for contract and part-time roles</span>
+          <span>Looking for a full-time role. Open to contract-to-hire and part-time.</span>
         </div>
       </div>
     </div>
