@@ -1,0 +1,541 @@
+{
+  "name": "Adam Edison",
+  "headline": "Senior Backend Engineer",
+  "location": "Harrisburg, PA",
+  "links": {
+    "site": "https://adamedison.com",
+    "github": "https://github.com/adam-edison",
+    "linkedin": "https://www.linkedin.com/in/adam-edison-software"
+  },
+  "summary": "Senior Backend Engineer specializing in Node.js and NestJS, with 10+ years of software engineering experience including 5+ years designing and building REST APIs and microservices, and 5 years in TypeScript. Led company-wide NestJS adoption at Kasa Living and designed the migration from a Java monolith to Node.js microservices at LendPro. Deep API integration experience with enterprise and vendor systems including Stripe, Segment, PointClickCare, and Worxhub. Writes unit and integration tests with Jest, applying test-driven development as the work calls for, plus API contract tests with Playwright and Supertest. Known for leading cross-team engineering improvements, authoring technical specifications, and mentoring engineers on API design and testing.",
+  "experiences": [
+    {
+      "position": "Founder, Lead Full-Stack Developer",
+      "company": "Ember & Tide",
+      "location": "Harrisburg, PA (Remote)",
+      "period": "04/2023 to 09/2026",
+      "projects": [
+        {
+          "name": "Run My Day",
+          "description": "An audio-guided assistant that runs your whole day from your calendar.",
+          "bullets": [
+            "Designed, coded, and deployed the entire app solo, and use it every day",
+            "Prototyped the spoken prompts in 2025 with Next.js, SQLite, the Google Calendar API, and the Google Journey TTS API",
+            "Moved speech to Kokoro, which runs on the user's own device, in an Expo and React Native web app with XState for client state and Workbox for offline use",
+            "Designed a contract-first TypeScript API with oRPC, OpenAPI, and Zod on Node.js and Express, with Awilix dependency injection and rate limiting",
+            "Stored data in PostgreSQL through Drizzle ORM migrations, with row-level security, Better Auth sign-in, and encrypted hourly backups on Docker Compose",
+            "Tested with Vitest, Jest, React Native Testing Library, Supertest, Testcontainers, Playwright, and Maestro, with every pull request checked in GitHub Actions",
+            "Added Pino structured logs, Sentry error tracking, Doppler secrets, and secret scanning"
+          ]
+        },
+        {
+          "name": "Is It Human?",
+          "description": "A cross-browser extension that detects AI-generated text and images. Reached alpha.",
+          "bullets": [
+            "Combined Sightengine deepfake detection, an OpenAI API confidence score, and the Anthropic API as a second opinion behind an object-oriented Node.js API on Netlify Functions (AWS Lambda), Supabase, and Postgres",
+            "Benchmarked 64 provider and model combinations and 1,409 multi-model lineups on 176 labeled samples, in a harness that uses object-oriented design and SQLite",
+            "Found setups with mean-squared-error scores of 87.7% for images and 96.9% for text at under $0.001 per scan",
+            "Modeled the product's unit economics with a tested pricing calculator. The most accurate setups needed 8 to 10% of free users to pay, versus 2 to 3% expected, so the product was shelved before launch",
+            "Tested with Vitest unit and integration tests and Playwright end-to-end tests, with GitHub Actions for CI and Doppler for secrets"
+          ]
+        },
+        {
+          "name": "Developer Workflow Assistant",
+          "description": "A command-line suite that automates engineering work for teams using Claude Code and OpenCode.",
+          "bullets": [
+            "Wrote typed TypeScript clients for the Linear and GitHub REST APIs, with structured JSON responses from AI agents",
+            "Protected code quality with antagonistic agent quality gates, static analysis, and human-in-the-loop review",
+            "Automated checks with GitHub Actions and Vitest unit and integration tests, with Doppler for secrets"
+          ]
+        },
+        {
+          "name": "Scaled Sources Website",
+          "bullets": [
+            "Delivered a pixel-perfect site with Claude Code, Astro, and TypeScript, with 0 ms total blocking time and perfect Lighthouse scores for SEO and Best Practices"
+          ]
+        }
+      ],
+      "technologies": [
+        "TypeScript",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "GitHub Actions",
+        "DigitalOcean",
+        "Claude Code",
+        "Astro",
+        "Linear SDK",
+        "GitHub API",
+        "OpenAI API",
+        "Anthropic API",
+        "LLM APIs",
+        "Netlify Functions",
+        "Supabase",
+        "SQLite",
+        "OpenCode",
+        "Doppler",
+        "Vitest",
+        "Playwright",
+        "HTML",
+        "CSS",
+        "Expo",
+        "React Native",
+        "XState",
+        "Next.js",
+        "Google Journey TTS API",
+        "Google Calendar API",
+        "Kokoro",
+        "Drizzle ORM",
+        "oRPC",
+        "OpenAPI",
+        "Zod",
+        "Awilix",
+        "Better Auth",
+        "Workbox",
+        "Docker",
+        "Jest",
+        "React Native Testing Library",
+        "Supertest",
+        "Testcontainers",
+        "Maestro",
+        "Pino",
+        "Sentry"
+      ],
+      "about": "Software consultancy for developer tools and AI-powered backend services."
+    },
+    {
+      "position": "Senior Backend Engineer",
+      "company": "Trust & Will",
+      "location": "Harrisburg, PA (Remote)",
+      "period": "03/2024 to 06/2025",
+      "projects": [
+        {
+          "name": "Membership Tiers",
+          "description": "Replaced one-time payments with three membership tiers. Drove a 20% increase in ARR for Q2 2025.",
+          "bullets": [
+            "Integrated Stripe subscriptions and webhooks, set the rules for what each tier includes, and migrated existing purchasers",
+            "Developed the Express admin REST endpoints and the React admin UI"
+          ]
+        },
+        {
+          "name": "Analytics Queue Service",
+          "description": "A vendor-agnostic analytics queue in Node.js and TypeScript on AWS SQS and Lambda.",
+          "bullets": [
+            "Designed an adapter pattern with TypeScript interfaces and event schemas, so the team could change analytics vendors without touching the code that sends events",
+            "Moved marketing data from Klaviyo to Segment, which feeds Iterable. Cut marketing tooling costs 20%, made metrics more consistent, and lowered MTU costs by filtering out test users"
+          ]
+        },
+        {
+          "name": "Deployment, Testing, and Standards",
+          "bullets": [
+            "Automated Git flow with GitHub Actions, saving each of 20 developers about an hour per day",
+            "Directed the staff engineer to add AWS Lambda Layers to the Serverless Framework deployment, which ended Lambda deployment failures and cut average deployment time by 90%",
+            "Ran Docker services through ECR on AWS Fargate, monitored with DataDog and CloudWatch",
+            "Covered the membership and analytics services with Jest unit tests and Playwright end-to-end tests, plus manual testing in Postman",
+            "Wrote 3 custom ESLint rules and configured 100+ existing rules across 13 repos, adopted by all 20 engineers"
+          ]
+        }
+      ],
+      "technologies": [
+        "AWS Fargate",
+        "AWS Lambda",
+        "AWS SQS",
+        "AWS CloudWatch",
+        "DataDog",
+        "Node.js",
+        "React.js",
+        "Next.js",
+        "React Query",
+        "Express.js",
+        "JavaScript",
+        "TypeScript",
+        "Docker",
+        "GitHub Actions",
+        "Microservices",
+        "Serverless",
+        "AWS ECR",
+        "Jest",
+        "Playwright",
+        "Postman",
+        "Stripe",
+        "MongoDB",
+        "NoSQL"
+      ],
+      "about": "Online estate planning platform serving over one million customers with wills, trusts, and probate services."
+    },
+    {
+      "position": "Senior Backend Engineer (Team Lead)",
+      "company": "Curastory",
+      "location": "Pittsburgh, PA (Remote)",
+      "period": "02/2023 to 04/2023",
+      "projects": [
+        {
+          "name": "Sports Highlight Video Platform",
+          "description": "Let creators add sponsored ad reads and licensed music to Pac-12 sports highlight clips. Designed for 1M+ APM Music tracks and football video from 12 universities.",
+          "bullets": [
+            "Architected the platform on Node.js and MongoDB, with 30+ pages of approved specs for 10+ internal RPC API endpoints across APM Music, Pac-12, and WeVideo",
+            "Served as interim project manager for the three integrations, reporting to the CEO. Broke about 10 epics into milestones and tickets for 5 people, with a delivery plan the CEO approved",
+            "As team lead, assigned the platform's React and TypeScript UI, deployed on Vercel, to a senior and a junior engineer working as a pair",
+            "Coached a junior backend engineer through the WeVideo API integration"
+          ]
+        },
+        {
+          "name": "Team Leadership and Process",
+          "bullets": [
+            "Led 4 engineers, owned sprint and workload planning, and resolved emergency customer-analytics issues within 4 hours",
+            "Introduced Agile Scrum, technical specifications, a best-practices guide, and code reviews, which went from 0% to 100% of PRs",
+            "Migrated all 5 engineers and 200+ tickets from Trello to JIRA as administrator",
+            "Lengthened sprints from 1 week to 2, raising uninterrupted development days per sprint from 3 to 8",
+            "Mentored 2 junior developers twice weekly on Git, regular expressions, CORS, and logging, and managed a contractor who tested and documented APIs"
+          ]
+        },
+        {
+          "name": "Security, Logging, and Testing",
+          "bullets": [
+            "Audited backend and frontend application security. Removed all hard-coded API keys, account information, and emails from Git, and stopped logs from sending full requests and responses to a third party",
+            "Replaced the logging system with Winston and Logtail, saving $10K per month",
+            "Added Jest unit tests, focused Playwright end-to-end tests on features, and used Postman for manual testing. Eliminated a sign-in step that failed 80% of the time"
+          ]
+        }
+      ],
+      "technologies": [
+        "AWS Fargate",
+        "AWS Lambda",
+        "AWS SQS",
+        "AWS CloudWatch",
+        "DataDog",
+        "Node.js",
+        "Nest.js",
+        "Next.js",
+        "React.js",
+        "Express.js",
+        "JavaScript",
+        "TypeScript",
+        "MongoDB",
+        "NoSQL",
+        "ElasticSearch",
+        "Docker",
+        "GitHub Actions",
+        "Microservices",
+        "Serverless",
+        "Heroku",
+        "Vercel",
+        "DigitalOcean",
+        "Jest",
+        "Playwright",
+        "Postman",
+        "Winston",
+        "Logtail"
+      ],
+      "about": "Platform connecting content creators with advertisers."
+    },
+    {
+      "position": "Senior Software Engineer",
+      "company": "Kasa Living, Inc.",
+      "location": "Pittsburgh, PA (Remote)",
+      "period": "01/2022 to 11/2022",
+      "projects": [
+        {
+          "name": "NestJS Adoption",
+          "bullets": [
+            "Created the NestJS proof of concept and reference architecture in TypeScript on Node.js",
+            "Trained teams on object-oriented design with dependency injection, modular design, shared DTOs, generic service and response types, validation pipes, and exception filters",
+            "Won adoption by all 6 engineering teams in place of plain Express, after a pilot on 2 teams",
+            "Raised throughput an estimated 50% on the pilot teams, and test coverage from about 40% to 90%"
+          ]
+        },
+        {
+          "name": "Quotes API",
+          "bullets": [
+            "Paired with another engineer to store calculation history in NoSQL (MongoDB) for the versioned Quotes REST API in Express on Node.js, which covered pricing, fees, discount codes, and dynamic room rates",
+            "Cut website checkout time by 90% by ending a full price recalculation on every discount code or stay change"
+          ]
+        },
+        {
+          "name": "Credit Card Authorization and Payments",
+          "bullets": [
+            "Designed the Stripe API integration for pre-stay card authorization and capture, and wrote its technical spec and OpenAPI contract in Stoplight",
+            "Led 2 engineers as they added multi-guest billing, company billing, and UI improvements",
+            "Implemented the Payments API, reducing billing errors by an estimated 50% and improving the accounting team's efficiency"
+          ]
+        },
+        {
+          "name": "ConfigStore",
+          "bullets": [
+            "Developed a shared configuration library for 10+ microservices in one week, working at staff-level scope. Deployments became 50% faster, and runtime configuration errors fell 75%"
+          ]
+        },
+        {
+          "name": "Deployment, Testing, and Documentation",
+          "bullets": [
+            "Deployed Lambda services with the Serverless Framework and long-running services on AWS Fargate",
+            "Tested with Jest unit and database integration tests, Supertest contract tests, and Postman, with Docker for local MongoDB",
+            "Contributed OpenAPI documentation in Stoplight for 15+ Quotes and Payments endpoints used by 2 teams"
+          ]
+        }
+      ],
+      "technologies": [
+        "JavaScript",
+        "TypeScript",
+        "Node.js",
+        "Express.js",
+        "Nest.js",
+        "MongoDB",
+        "AWS CDK",
+        "Serverless",
+        "AWS Lambda",
+        "AWS Fargate",
+        "AWS EC2",
+        "Microservices",
+        "Docker",
+        "GitHub Actions",
+        "JIRA",
+        "Jest",
+        "OpenAPI",
+        "Postman",
+        "Stoplight",
+        "Supertest",
+        "Stripe",
+        "NoSQL"
+      ],
+      "about": "Hospitality booking platform for tech-enabled short-term rentals across 100+ properties."
+    },
+    {
+      "position": "Senior Software Engineer",
+      "company": "Uniguest",
+      "detail": "formerly Touchtown",
+      "location": "Pittsburgh, PA (Remote)",
+      "period": "08/2019 to 01/2022",
+      "projects": [
+        {
+          "name": "PointClickCare Integration",
+          "description": "Real-time resident updates for 5+ communities. Replaced a monthly CSV import that failed 4 out of 5 times, and kept a customer that had planned to leave.",
+          "bullets": [
+            "Architected the event-driven integration with AWS API Gateway, SNS, SQS, and Lambda over an object-oriented Java Spring MVC and SQL Server middle tier with bearer token auth",
+            "Drained the vendor's event queue into an SQS ingest queue with dead-letter handling",
+            "Deployed the Lambda functions, Lambda Layers, and API Gateway with AWS CDK, tested locally with AWS SAM and in Postman",
+            "Developed the internal Node.js REST API that let administrators search facilities and link or create residents from patients"
+          ]
+        },
+        {
+          "name": "Worxhub Integration",
+          "bullets": [
+            "Delivered real-time maintenance work orders through a Node.js and Express integration with the versioned Worxhub REST API, with API key auth, structured errors, and retries",
+            "Decreased resolution time by 40% by replacing emailed maintenance requests"
+          ]
+        },
+        {
+          "name": "Testing and Documentation",
+          "bullets": [
+            "Authored a Bitbucket Pipelines workflow for Node.js and AWS Lambda with a Docker test database. Introduced the first integration tests to the codebase, and a second repo adopted the workflow",
+            "Spearheaded integration testing of database interactions, delivering the major calendar event unrolling procedure 25% faster",
+            "Mentored engineers on integration testing with Mocha and Chai for Node.js and JUnit5 for Java. 4 senior engineers and 1 junior engineer adopted it on their own, including for the largest customer's rollout",
+            "Documented 2 major features with OpenAPI in Swagger and technical specs, so backend and frontend engineers could work in parallel",
+            "Delivered work in both Kanban and Agile on a 10-engineer team"
+          ]
+        }
+      ],
+      "technologies": [
+        "Java",
+        "JavaScript",
+        "Node.js",
+        "Express.js",
+        "AWS CDK",
+        "AWS SAM",
+        "AWS Lambda",
+        "AWS API Gateway",
+        "AWS SNS",
+        "AWS SQS",
+        "AWS EC2",
+        "Spring MVC",
+        "Docker",
+        "MS SQL Server",
+        "Microservices",
+        "BitBucket",
+        "JIRA",
+        "OpenAPI",
+        "Swagger",
+        "Postman",
+        "Mocha",
+        "Chai",
+        "JUnit"
+      ],
+      "about": "Resident engagement and communication platform for senior living communities."
+    },
+    {
+      "position": "Senior Software Engineer",
+      "company": "LendPro",
+      "location": "Pittsburgh, PA (Remote)",
+      "period": "12/2018 to 07/2019",
+      "projects": [
+        {
+          "name": "Node.js Platform Migration",
+          "bullets": [
+            "Designed the move from an unreliable Java monolith to Node.js microservices in Express, Docker, and PostgreSQL, including kiosk integrations",
+            "Specified APIs, data models, translation layers, error handling, and horizontal scaling with failover",
+            "Tested new API endpoints with Postman during development"
+          ]
+        },
+        {
+          "name": "Engineering Standards and Training",
+          "bullets": [
+            "Overhauled the Java Ant build, reducing build time by 60% and saving 1 hour of developer time daily",
+            "Contributed to formal standards for code review, static analysis, testing, deployment, and security",
+            "Co-led and co-authored a 1-day OWASP and SANS web application security training for the 5-engineer team",
+            "Created a 2-week test-driven development course with Jest, and recommended Udemy React.js courses"
+          ]
+        }
+      ],
+      "technologies": [
+        "Java",
+        "Ant",
+        "Docker",
+        "JavaScript",
+        "React.js",
+        "Node.js",
+        "Express.js",
+        "Microservices",
+        "PostgreSQL",
+        "Jest",
+        "Postman",
+        "HTML",
+        "CSS",
+        "Linux"
+      ],
+      "about": "Point-of-sale financing platform that lets retail customers apply from an iPad or self-service kiosk."
+    },
+    {
+      "position": "Senior Software Engineer",
+      "company": "Ebix",
+      "detail": "Ebix Health division",
+      "location": "Pittsburgh, PA",
+      "period": "09/2016 to 09/2018",
+      "projects": [
+        {
+          "name": "LIN Application",
+          "description": "A health plan enrollment web application.",
+          "bullets": [
+            "Implemented fixes, features, and architecture changes in an object-oriented Java backend with a Bootstrap UI and DBC database",
+            "Converted the legacy UI to responsive jQuery and Bootstrap",
+            "Brought the JSF1.2 code closer to industry standards for UI/UX, security, and long-term maintenance",
+            "Completed a Spring Boot and Maven proof of concept for the LIN migration, with test-driven development and automated feature testing"
+          ]
+        },
+        {
+          "name": "Security and Compliance",
+          "bullets": [
+            "Resolved 100% of high-priority security concerns from annual external audits, protecting sensitive patient health information (PHI)",
+            "Developed a Java command-line application to compare and synchronize 500+ external HIPAA code-set updates, ensuring regulatory compliance"
+          ]
+        },
+        {
+          "name": "Infrastructure",
+          "bullets": [
+            "Worked in a single-tenant deployment environment with Java EE and Linux virtual servers",
+            "Introduced GitLab for version control and became its Community Server Administrator"
+          ]
+        }
+      ],
+      "technologies": ["Java", "Spring Boot", "Maven", "JSF", "Bootstrap", "jQuery", "DBC", "Apache Tomcat", "GitLab"]
+    }
+  ],
+  "previousExperience": [
+    {
+      "position": "Self-Employed Music Instructor",
+      "company": "Self-Employed",
+      "detail": "Full-time, and part-time alongside software jobs",
+      "location": "Falls Church, VA",
+      "period": "08/2010 to 08/2016",
+      "projects": [],
+      "technologies": []
+    },
+    {
+      "position": "Open Source Developer",
+      "company": "Ginkgo Street Labs",
+      "location": "Washington, D.C.",
+      "period": "11/2015 to 04/2016",
+      "projects": [],
+      "technologies": []
+    },
+    {
+      "position": "Consultant Developer",
+      "company": "Acumen Solutions",
+      "detail": "Client: SoundExchange",
+      "location": "McLean, VA",
+      "period": "05/2014 to 01/2015",
+      "projects": [],
+      "technologies": []
+    },
+    {
+      "position": "Quality Engineer",
+      "company": "MicroStrategy (now Strategy)",
+      "location": "McLean, VA",
+      "period": "01/2008 to 08/2010",
+      "projects": [],
+      "technologies": []
+    },
+    {
+      "position": "Technical Support Engineer",
+      "company": "MicroStrategy (now Strategy)",
+      "location": "McLean, VA",
+      "period": "05/2007 to 01/2008",
+      "projects": [],
+      "technologies": []
+    }
+  ],
+  "education": "Bachelor of Science in Chemical Engineering, Carnegie Mellon University (Pittsburgh, PA), with supplementary studies in Music",
+  "skills": {
+    "Languages": ["JavaScript", "TypeScript", "SQL", "Java", "HTML", "CSS", "Visual Basic", "C++"],
+    "Frameworks/Libraries": [
+      "Node.js",
+      "Express",
+      "Nest.js",
+      "React",
+      "Next.js",
+      "React Query",
+      "Spring MVC",
+      "Serverless",
+      "Jest",
+      "Mocha",
+      "Supertest",
+      "JUnit",
+      "Chai"
+    ],
+    "APIs": ["OpenAI API", "Anthropic API", "LLM APIs", "Linear SDK", "GitHub API"],
+    "Databases": ["PostgreSQL", "MySQL", "MongoDB (NoSQL)", "ElasticSearch", "MS SQL Server", "Oracle SQL / PL SQL"],
+    "Cloud/Infrastructure": [
+      "AWS EC2",
+      "AWS ECR",
+      "AWS Fargate",
+      "AWS Lambda",
+      "AWS API Gateway",
+      "AWS SQS",
+      "AWS SNS",
+      "AWS IAM",
+      "AWS CloudWatch",
+      "AWS SAM",
+      "Docker",
+      "Apache Tomcat"
+    ],
+    "Specializations": [
+      "Object-Oriented Design",
+      "REST API",
+      "Event-Driven API",
+      "Microservices Architecture",
+      "Database Schema Design",
+      "RESTful API-first Design"
+    ],
+    "Deployment and CI/CD": [
+      "AWS CDK",
+      "Serverless",
+      "Docker",
+      "DigitalOcean",
+      "Heroku",
+      "Vercel",
+      "GitHub Actions",
+      "Bitbucket Pipelines",
+      "Jenkins"
+    ]
+  }
+}

@@ -33,12 +33,8 @@
 /*.woff
   Cache-Control: public, max-age=31536000, immutable
 
-# Cache PDF (1 year)
-/*.pdf
-  Cache-Control: public, max-age=31536000, immutable
-
-# Cache favicon files (1 year)
-/favicon/*
+# Cache icon files (1 year)
+/icons/*
   Cache-Control: public, max-age=31536000, immutable
 
 # HTML pages - short cache to allow updates

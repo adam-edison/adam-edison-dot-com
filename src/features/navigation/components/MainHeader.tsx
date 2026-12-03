@@ -1,59 +1,36 @@
-import { SocialIconLink } from './SocialIconLink';
+import { CommandPaletteButton } from './CommandPaletteButton';
 import { NavLink } from './NavLink';
+import { SocialIconLink } from './SocialIconLink';
+import { useCommandPalette } from '@/features/navigation/CommandPaletteContext';
+import { SOCIAL_LINKS } from '@/features/navigation/social-links';
 import { GitHubIcon } from '@/shared/components/icons/GitHubIcon';
 import { LinkedInIcon } from '@/shared/components/icons/LinkedInIcon';
-import { SOCIAL_LINKS } from '@/features/navigation/social-links';
 
 export function MainHeader() {
-  const navigationLinks = (
-    <>
-      <NavLink href="/">Home</NavLink>
-      <NavLink href="/resume">Resume</NavLink>
-      <NavLink href="/contact">Contact</NavLink>
-    </>
-  );
-
-  const socialIcons = (
-    <>
-      <SocialIconLink href={SOCIAL_LINKS.github} label="GitHub">
-        <GitHubIcon />
-      </SocialIconLink>
-      <SocialIconLink href={SOCIAL_LINKS.linkedin} label="LinkedIn">
-        <LinkedInIcon />
-      </SocialIconLink>
-    </>
-  );
+  const { openCommand } = useCommandPalette();
 
   return (
-    <header className="mb-8 lg:mb-16">
-      {/* Mobile Layout: Adam Edison on top */}
-      <div className="flex flex-col lg:hidden">
-        <NavLink href="/" className="self-center mb-8">
-          <h1 className="text-3xl lg:text-4xl font-bold text-center mb-4">Adam Edison</h1>
-        </NavLink>
-        <nav className="flex justify-center">
-          <div className="flex items-center space-x-6">
-            {/* Social Icons */}
-            <div className="flex space-x-4">{socialIcons}</div>
-
-            {/* Navigation Links */}
-            <div className="flex space-x-6">{navigationLinks}</div>
-          </div>
+    <header className="mb-8 lg:mb-16 flex flex-col lg:flex-row items-center justify-between gap-6">
+      <NavLink href="/" className="text-3xl lg:text-4xl font-bold">
+        Adam Edison
+      </NavLink>
+      <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-4">
+        <nav aria-label="Main" className="flex flex-wrap justify-center gap-x-6 gap-y-3">
+          <NavLink href="/">Home</NavLink>
+          <NavLink href="/projects">Projects</NavLink>
+          <NavLink href="/about">About</NavLink>
+          <NavLink href="/resume">Resume</NavLink>
+          <NavLink href="/contact">Contact</NavLink>
         </nav>
-      </div>
-
-      {/* Desktop Layout: Original side-by-side */}
-      <div className="hidden lg:flex justify-between items-center">
-        <NavLink href="/">
-          <h1 className="text-4xl font-bold">Adam Edison</h1>
-        </NavLink>
-        <nav className="flex items-center space-x-8">
-          {/* Social Icons */}
-          <div className="flex space-x-4">{socialIcons}</div>
-
-          {/* Navigation Links */}
-          <div className="flex space-x-8">{navigationLinks}</div>
-        </nav>
+        <div className="flex gap-4">
+          <SocialIconLink href={SOCIAL_LINKS.github} label="GitHub">
+            <GitHubIcon />
+          </SocialIconLink>
+          <SocialIconLink href={SOCIAL_LINKS.linkedin} label="LinkedIn">
+            <LinkedInIcon />
+          </SocialIconLink>
+        </div>
+        <CommandPaletteButton onClick={openCommand} />
       </div>
     </header>
   );

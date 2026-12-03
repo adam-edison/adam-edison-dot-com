@@ -10,7 +10,7 @@ import {
   CommandList
 } from '@/shared/components/ui/command';
 import { Dialog, DialogContent } from '@/shared/components/ui/dialog';
-import { Home, FileText, Mail, Github, Linkedin, Code } from 'lucide-react';
+import { Home, FileText, Mail, Github, Linkedin, Code, FolderOpen, User } from 'lucide-react';
 import { SOCIAL_LINKS } from '@/features/navigation/social-links';
 import { useCommandPalette } from '@/features/navigation/CommandPaletteContext';
 import { ClientConfiguration } from '@/shared/config/clientConfig';
@@ -42,6 +42,14 @@ export function CommandPalette() {
               <CommandItem onSelect={() => handleNavigate('/')}>
                 <Home className="mr-2 h-4 w-4" />
                 <span>Home</span>
+              </CommandItem>
+              <CommandItem onSelect={() => handleNavigate('/projects')}>
+                <FolderOpen className="mr-2 h-4 w-4" />
+                <span>Projects</span>
+              </CommandItem>
+              <CommandItem onSelect={() => handleNavigate('/about')}>
+                <User className="mr-2 h-4 w-4" />
+                <span>About</span>
               </CommandItem>
               <CommandItem onSelect={() => handleNavigate('/resume')}>
                 <FileText className="mr-2 h-4 w-4" />

@@ -2,7 +2,7 @@ export function DownloadButton() {
   return (
     <div className="max-w-5xl mx-auto mb-8">
       <a
-        href="/resume.pdf"
+        href="/adam-edison-resume.pdf"
         download="Adam_Edison_Resume.pdf"
         className="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-lg transition-colors"
       >

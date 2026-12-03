@@ -91,6 +91,40 @@ body {
   font-family: var(--font-sans), system-ui, sans-serif;
 }
 
+@keyframes letter-bounce {
+  0% {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  7.5% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  15% {
+    transform: translateY(-14px);
+  }
+  30% {
+    transform: translateY(5px);
+  }
+  45% {
+    transform: translateY(-2px);
+  }
+  60%,
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.bouncing-letter {
+  animation: letter-bounce 2s ease-in-out backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bouncing-letter {
+    animation: none;
+  }
+}
+
 .dark {
   --background: oklch(0.145 0 0);
   --foreground: oklch(0.985 0 0);

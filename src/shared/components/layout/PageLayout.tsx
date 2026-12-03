@@ -1,4 +1,3 @@
-import { HeaderBanner } from '@/features/navigation/components/HeaderBanner';
 import { MainHeader } from '@/features/navigation/components/MainHeader';
 import { cn } from '@/shared/utils';
 
@@ -12,10 +11,9 @@ export function PageLayout({ children, className }: PageLayoutProps) {
 
   return (
     <div className="min-h-screen bg-black text-white">
-      <HeaderBanner />
       <div className={containerClasses}>
         <MainHeader />
-        {children}
+        <main>{children}</main>
       </div>
     </div>
   );

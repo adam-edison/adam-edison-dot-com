@@ -1,6 +1,7 @@
 interface PreviousExperienceItem {
   position: string;
   company: string;
+  detail?: string;
   location: string;
   period: string;
 }
@@ -20,6 +21,7 @@ export function PreviousExperience({ experiences }: PreviousExperienceProps) {
               <div>
                 <h3 className="text-lg font-semibold text-white">{exp.position}</h3>
                 <p className="text-blue-300">{exp.company}</p>
+                {exp.detail && <p className="text-sm text-gray-400">{exp.detail}</p>}
               </div>
               <div className="text-sm text-gray-400 mt-1 lg:mt-0">
                 <p>{exp.location}</p>

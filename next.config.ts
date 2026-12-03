@@ -37,15 +37,6 @@ const nextConfig: NextConfig = {
         ]
       },
       {
-        source: '/story/:path*',
-        headers: [
-          {
-            key: 'Cache-Control',
-            value: 'public, max-age=31536000, immutable'
-          }
-        ]
-      },
-      {
         source: '/:path*.webp',
         headers: [
           {
@@ -56,15 +47,6 @@ const nextConfig: NextConfig = {
       },
       {
         source: '/:path*.svg',
-        headers: [
-          {
-            key: 'Cache-Control',
-            value: 'public, max-age=31536000, immutable'
-          }
-        ]
-      },
-      {
-        source: '/resume.pdf',
         headers: [
           {
             key: 'Cache-Control',

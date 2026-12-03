@@ -130,8 +130,6 @@ Sentry error tracking env vars are validated by `src/shared/config/EnvironmentSc
 src/
 ├── components/      # Reusable React components
 │   ├── GitHubIcon.tsx
-│   ├── HeaderBanner.tsx
-│   ├── HeroSection.tsx
 │   ├── LinkedInIcon.tsx
 │   ├── MainHeader.tsx
 │   ├── NavLink.tsx
@@ -256,7 +254,7 @@ The project includes `SearchEngineOptimization.md` with comprehensive SEO guidel
 
 - Uses Pages Router architecture (not App Router)
 - Path aliases configured (`@/*` maps to `./src/*`)
-- Resume PDF available in `/public/resume.pdf`
+- Resume PDF available in `/public/adam-edison-resume.pdf`
 - Run `npm run lint` to check for code quality issues
 - Run `npm run format` to auto-format code before commits
 
