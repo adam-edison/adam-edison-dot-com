@@ -8,31 +8,6 @@
     "linkedin": "https://www.linkedin.com/in/adam-edison-software"
   },
   "summary": "Senior Backend Engineer specializing in Node.js and NestJS, with 10+ years of software engineering experience including 5+ years designing and building REST APIs and microservices, and 5 years in TypeScript. Led company-wide NestJS adoption at Kasa Living and designed the migration from a Java monolith to Node.js microservices at LendPro. Deep API integration experience with enterprise and vendor systems including Stripe, Segment, PointClickCare, and Worxhub. Writes unit and integration tests with Jest, applying test-driven development as the work calls for, plus API contract tests with Playwright and Supertest. Known for leading cross-team engineering improvements, authoring technical specifications, and mentoring engineers on API design and testing.",
-  "personalProjects": [
-    {
-      "name": "Run My Day",
-      "period": "08/2025 to Present",
-      "description": "An audio-guided assistant that runs your whole day from your calendar.",
-      "bullets": [
-        "Designed, coded, and deployed the entire app solo, and use it every day",
-        "Prototyped the spoken prompts in 2025 with Next.js, SQLite, the Google Calendar API, and the Google Journey TTS API",
-        "Moved speech to Kokoro, which runs on the user's own device, in an Expo web app with a Node.js and Express server on PostgreSQL"
-      ],
-      "technologies": [
-        "TypeScript",
-        "React.js",
-        "Expo",
-        "Next.js",
-        "Node.js",
-        "Express.js",
-        "PostgreSQL",
-        "SQLite",
-        "Google Journey TTS API",
-        "Google Calendar API",
-        "Kokoro"
-      ]
-    }
-  ],
   "experiences": [
     {
       "position": "Founder, Lead Full-Stack Developer",
@@ -40,6 +15,15 @@
       "location": "Harrisburg, PA (Remote)",
       "period": "04/2023 to 09/2026",
       "projects": [
+        {
+          "name": "Run My Day",
+          "description": "An audio-guided assistant that runs your whole day from your calendar.",
+          "bullets": [
+            "Designed, coded, and deployed the entire app solo, and use it every day",
+            "Prototyped the spoken prompts in 2025 with Next.js, SQLite, the Google Calendar API, and the Google Journey TTS API",
+            "Moved speech to Kokoro, which runs on the user's own device, in an Expo web app with a Node.js and Express server on PostgreSQL"
+          ]
+        },
         {
           "name": "Is It Human?",
           "description": "A cross-browser extension that detects AI-generated text and images. Reached alpha.",
@@ -90,7 +74,12 @@
         "Vitest",
         "Playwright",
         "HTML",
-        "CSS"
+        "CSS",
+        "Expo",
+        "Next.js",
+        "Google Journey TTS API",
+        "Google Calendar API",
+        "Kokoro"
       ],
       "about": "Software consultancy for developer tools and AI-powered backend services."
     },
