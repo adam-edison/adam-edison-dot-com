@@ -113,7 +113,6 @@ For detailed test scenarios, see [MANUAL-TESTING.md](./MANUAL-TESTING.md).
 
 - **[Radix UI](https://radix-ui.com)** - Accessible component primitives
 - **[Lucide React](https://lucide.dev)** - Icon library
-- **[GSAP](https://greensock.com/gsap)** - Animation library
 - **[Tailwind Merge](https://github.com/dcastil/tailwind-merge)** - Utility class merging
 
 ### Forms & Validation
