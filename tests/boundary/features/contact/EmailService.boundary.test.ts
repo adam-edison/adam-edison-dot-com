@@ -29,13 +29,7 @@ describe('Resend Email Integration (Boundary)', () => {
       message: 'This is a boundary integration test for email sending functionality.'
     };
 
-    const emailServiceResult = EmailService.fromEnv();
-
-    if (!emailServiceResult.success) {
-      fail('Email service initialization failed');
-    }
-
-    const emailService = emailServiceResult.data;
+    const emailService = EmailService.fromEnv();
     const result = await emailService.sendContactEmail(testData);
 
     expect(result).toMatchObject({

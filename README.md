@@ -6,7 +6,7 @@ Source code for [adamedison.com](https://adamedison.com) - a personal website bu
 
 ### Prerequisites
 
-- Node.js 18+ installed
+- Node.js 20.19+ (or 22.12+) installed
 - npm or yarn package manager
 
 ### Installation
