@@ -21,14 +21,18 @@
           "bullets": [
             "Designed, coded, and deployed the entire app solo, and use it every day",
             "Prototyped the spoken prompts in 2025 with Next.js, SQLite, the Google Calendar API, and the Google Journey TTS API",
-            "Moved speech to Kokoro, which runs on the user's own device, in an Expo web app with a Node.js and Express server on PostgreSQL"
+            "Moved speech to Kokoro, which runs on the user's own device, in an Expo and React Native app for the web with Workbox for offline use",
+            "Designed a contract-first TypeScript API with oRPC, OpenAPI, and Zod on Node.js and Express, with Awilix dependency injection and rate limiting",
+            "Stored data in PostgreSQL through Drizzle ORM migrations, with row-level security, Better Auth sign-in, and encrypted hourly backups on Docker Compose",
+            "Tested with Vitest, Jest, React Native Testing Library, Supertest, Testcontainers, Playwright, and Maestro, with every pull request checked in GitHub Actions",
+            "Added Pino structured logs, Sentry error tracking, Doppler secrets, and secret scanning"
           ]
         },
         {
           "name": "Is It Human?",
           "description": "A cross-browser extension that detects AI-generated text and images. Reached alpha.",
           "bullets": [
-            "Combined Sightengine deepfake detection, an OpenAI confidence score, and Anthropic as a second opinion behind an object-oriented Node.js API on Netlify Functions (AWS Lambda), Supabase, and Postgres",
+            "Combined Sightengine deepfake detection, an OpenAI API confidence score, and the Anthropic API as a second opinion behind an object-oriented Node.js API on Netlify Functions (AWS Lambda), Supabase, and Postgres",
             "Benchmarked 64 provider and model combinations and 1,409 multi-model lineups on 176 labeled samples, in a harness that uses object-oriented design and SQLite",
             "Found setups with mean-squared-error scores of 87.7% for images and 96.9% for text at under $0.001 per scan",
             "Modeled the product's unit economics with a tested pricing calculator. The most accurate setups needed 8 to 10% of free users to pay, versus 2 to 3% expected, so the product was shelved before launch",
@@ -76,10 +80,26 @@
         "HTML",
         "CSS",
         "Expo",
+        "React Native",
         "Next.js",
         "Google Journey TTS API",
         "Google Calendar API",
-        "Kokoro"
+        "Kokoro",
+        "Drizzle ORM",
+        "oRPC",
+        "OpenAPI",
+        "Zod",
+        "Awilix",
+        "Better Auth",
+        "Workbox",
+        "Docker",
+        "Jest",
+        "React Native Testing Library",
+        "Supertest",
+        "Testcontainers",
+        "Maestro",
+        "Pino",
+        "Sentry"
       ],
       "about": "Software consultancy for developer tools and AI-powered backend services."
     },
@@ -283,7 +303,7 @@
     {
       "position": "Senior Software Engineer",
       "company": "Uniguest",
-      "detail": "Touchtown is now Uniguest",
+      "detail": "formerly Touchtown",
       "location": "Pittsburgh, PA (Remote)",
       "period": "08/2019 to 01/2022",
       "projects": [
@@ -311,7 +331,7 @@
             "Spearheaded integration testing of database interactions, delivering the major calendar event unrolling procedure 25% faster",
             "Mentored engineers on integration testing with Mocha and Chai for Node.js and JUnit5 for Java. 4 senior engineers and 1 junior engineer adopted it on their own, including for the largest customer's rollout",
             "Documented 2 major features with OpenAPI in Swagger and technical specs, so backend and frontend engineers could work in parallel",
-            "Helped move the 10-engineer team from Kanban to Agile, with clearer priorities and better tracking"
+            "Delivered work in both Kanban and Agile on a 10-engineer team"
           ]
         }
       ],
@@ -360,7 +380,7 @@
           "name": "Engineering Standards and Training",
           "bullets": [
             "Overhauled the Java Ant build, reducing build time by 60% and saving 1 hour of developer time daily",
-            "Helped set formal standards for code review, static analysis, testing, deployment, and security",
+            "Contributed to formal standards for code review, static analysis, testing, deployment, and security",
             "Co-led and co-authored a 1-day OWASP and SANS web application security training for the 5-engineer team",
             "Created a 2-week test-driven development course with Jest, and recommended Udemy React.js courses"
           ]
@@ -393,6 +413,7 @@
       "projects": [
         {
           "name": "LIN Application",
+          "description": "A health plan enrollment web application.",
           "bullets": [
             "Implemented fixes, features, and architecture changes in an object-oriented Java backend with a Bootstrap UI and DBC database",
             "Converted the legacy UI to responsive jQuery and Bootstrap",
@@ -415,15 +436,14 @@
           ]
         }
       ],
-      "technologies": ["Java", "Spring Boot", "Maven", "JSF", "Bootstrap", "jQuery", "DBC", "Apache Tomcat", "GitLab"],
-      "about": "LIN, a health plan enrollment web application."
+      "technologies": ["Java", "Spring Boot", "Maven", "JSF", "Bootstrap", "jQuery", "DBC", "Apache Tomcat", "GitLab"]
     }
   ],
   "previousExperience": [
     {
       "position": "Self-Employed Music Instructor",
       "company": "Self-Employed",
-      "detail": "Full-time, and part-time while I held software jobs from 2014 to 2016",
+      "detail": "Full-time, and part-time alongside software jobs",
       "location": "Falls Church, VA",
       "period": "08/2010 to 08/2016",
       "projects": [],
@@ -465,7 +485,7 @@
   ],
   "education": "Bachelor of Science in Chemical Engineering, Carnegie Mellon University (Pittsburgh, PA), with supplementary studies in Music",
   "skills": {
-    "Languages": ["JavaScript", "TypeScript", "SQL", "Java", "Visual Basic", "C++"],
+    "Languages": ["JavaScript", "TypeScript", "SQL", "Java", "HTML", "CSS", "Visual Basic", "C++"],
     "Frameworks/Libraries": [
       "Node.js",
       "Express",
@@ -481,7 +501,8 @@
       "JUnit",
       "Chai"
     ],
-    "Databases": ["PostgreSQL", "MySQL", "MongoDB (NoSQL)", "MS SQL Server", "Oracle SQL / PL SQL"],
+    "APIs": ["OpenAI API", "Anthropic API", "LLM APIs", "Linear SDK", "GitHub API"],
+    "Databases": ["PostgreSQL", "MySQL", "MongoDB (NoSQL)", "ElasticSearch", "MS SQL Server", "Oracle SQL / PL SQL"],
     "Cloud/Infrastructure": [
       "AWS EC2",
       "AWS ECR",
@@ -509,6 +530,7 @@
       "Serverless",
       "Docker",
       "DigitalOcean",
+      "Heroku",
       "Vercel",
       "GitHub Actions",
       "Bitbucket Pipelines",

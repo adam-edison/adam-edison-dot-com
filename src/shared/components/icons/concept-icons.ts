@@ -47,6 +47,7 @@ export const conceptIcons: Record<string, LucideIcon> = {
   'AWS SAM': CloudCog,
   'AWS SNS': Bell,
   'AWS SQS': ListOrdered,
+  Awilix: Blocks,
   DBC: Database,
   'Database Schema Design': Table2,
   Doppler: Lock,
@@ -61,6 +62,7 @@ export const conceptIcons: Record<string, LucideIcon> = {
   'LLM APIs': Bot,
   Logtail: ScrollText,
   'MS SQL Server': Database,
+  Maestro: Smartphone,
   Microservices: Boxes,
   'Microservices Architecture': Boxes,
   MySQL: Database,
@@ -74,6 +76,9 @@ export const conceptIcons: Record<string, LucideIcon> = {
   SQL: Database,
   Stoplight: FileText,
   Supertest: FlaskConical,
+  Testcontainers: Container,
   'Visual Basic': AppWindow,
-  Winston: ScrollText
+  Winston: ScrollText,
+  Workbox: Package,
+  oRPC: ArrowLeftRight
 };
