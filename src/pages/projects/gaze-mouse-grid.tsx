@@ -25,7 +25,9 @@ export default function GazeMouseGrid() {
             See the code on GitHub
           </a>
         </p>
-        <YouTubePlayer videoId={gazeMouseGrid.videoId} title="Gaze Mouse Grid demo video" />
+        <div className="mb-10">
+          <YouTubePlayer videoId={gazeMouseGrid.videoId} title="Gaze Mouse Grid demo video" />
+        </div>
         {gazeMouseGrid.sections.map((section) => (
           <ProjectSectionBlock key={section.heading} section={section} />
         ))}

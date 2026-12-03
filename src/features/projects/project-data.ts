@@ -10,6 +10,7 @@ export interface Project {
   summary: string;
   codeUrl: string;
   videoId: string;
+  previewImage: string;
   technologies: string[];
   sections: ProjectSection[];
 }
@@ -21,6 +22,7 @@ export const gazeMouseGrid: Project = {
     'A Talon plugin that uses an eye tracker and mouth sounds to click anywhere on screen. I built it during my time at Ember & Tide.',
   codeUrl: 'https://github.com/adam-edison/talon-gaze-mouse-grid',
   videoId: '0RdPpYgEkDo',
+  previewImage: '/videos/gaze-mouse-grid.jpg',
   technologies: ['Python', 'Talon'],
   sections: [
     {
