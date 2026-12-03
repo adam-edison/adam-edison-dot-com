@@ -19,6 +19,7 @@ export function ExperienceItem({ experience, isLast }: ExperienceItemProps) {
           <div>
             <h3 className="text-xl font-semibold text-white">{experience.position}</h3>
             <p className="text-lg text-blue-300">{experience.company}</p>
+            {experience.detail && <p className="text-sm text-gray-400">{experience.detail}</p>}
           </div>
           <div className="text-sm text-gray-400 mt-1 lg:mt-0">
             <p>{experience.location}</p>
