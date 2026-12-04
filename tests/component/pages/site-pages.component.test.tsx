@@ -1,30 +1,21 @@
-import assert from 'node:assert';
 import type { ComponentType } from 'react';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import { describe, expect, it, vi } from 'vitest';
 import { CommandPaletteProvider } from '@/features/navigation/CommandPaletteContext';
 import { tools } from '@/features/home/tool-data';
 import { experiences } from '@/features/resume/resume-data';
-import { exampleProjects } from '@/features/services/example-projects';
-import { highlightProject } from '@/features/services/highlight-project';
 import About from '@/pages/about';
 import Contact from '@/pages/contact';
 import HomePage from '@/pages/index';
 import Projects from '@/pages/projects';
 import GazeMouseGrid from '@/pages/projects/gaze-mouse-grid';
 import Resume from '@/pages/resume';
-import FixVibeCodedAppsPage from '@/pages/services/fix-vibe-coded-apps';
+import FixVibeCodedApps from '@/pages/services/fix-vibe-coded-apps';
 
 vi.mock('next/router', () => ({ useRouter: () => ({ push: vi.fn() }) }));
 
-const highlightedProjects = await Promise.all(exampleProjects.map(highlightProject));
-
 function Home() {
   return <HomePage tools={tools} />;
-}
-
-function FixVibeCodedApps() {
-  return <FixVibeCodedAppsPage projects={highlightedProjects} />;
 }
 
 const pages: [string, ComponentType][] = [
@@ -36,20 +27,6 @@ const pages: [string, ComponentType][] = [
   ['Contact', Contact],
   ['Fix vibe-coded apps', FixVibeCodedApps]
 ];
-
-const statisticLabels = /^(behaviors fixed|tests added|bugs fixed|bugs caught by the new tests)$/;
-
-function describeExampleSection(heading: HTMLElement) {
-  const section = heading.closest('section');
-  assert(section);
-  const captions = within(section)
-    .getAllByText(/^(Before|After)$/)
-    .map((caption) => caption.textContent);
-  const statistics = within(section)
-    .getAllByText(statisticLabels)
-    .map((statistic) => statistic.textContent);
-  return { heading: heading.textContent, captions, statistics };
-}
 
 function renderPage(Page: ComponentType) {
   return render(
@@ -144,8 +121,8 @@ describe('site pages', () => {
     renderPage(FixVibeCodedApps);
 
     const notices = [
-      'I charge per project, not per hour.',
-      'Send me a message about your app. I review the code and send you a fixed price before any work starts.',
+      'You pay one price for the whole project, not by the hour.',
+      'Send me a message about your app. I look through the code and send you a fixed price before any work starts.',
       'I have limited time for side work. I take one client at a time, so there may be a short waitlist.'
     ];
     expect(notices.map((notice) => screen.getByText(notice).textContent)).toEqual(notices);
@@ -154,23 +131,23 @@ describe('site pages', () => {
   it('links the service page to the contact form', () => {
     renderPage(FixVibeCodedApps);
 
-    expect(screen.getByRole('link', { name: 'Ask for a code review' })).toHaveAttribute('href', '/contact');
+    expect(screen.getByRole('link', { name: 'Get a price for your app' })).toHaveAttribute('href', '/contact');
   });
 
-  it('shows the code and the statistics under each example project heading', () => {
+  it('shows one made-up example project on the service page', () => {
     renderPage(FixVibeCodedApps);
 
-    const sections = screen
+    const exampleHeadings = screen
       .getAllByRole('heading', { level: 2, name: /^Example project:/ })
-      .map(describeExampleSection);
-    const expectedSections = ['Sign-up and login', 'Online store checkout', 'Booking app', 'Game high scores'].map(
-      (kind) => ({
-        heading: `Example project: ${kind}`,
-        captions: ['Before', 'After'],
-        statistics: ['behaviors fixed', 'tests added', 'bugs fixed', 'bugs caught by the new tests']
-      })
-    );
-    expect(sections).toEqual(expectedSections);
+      .map((heading) => heading.textContent);
+    expect(exampleHeadings).toEqual(['Example project: Online store checkout']);
+    expect(screen.getByText(/^This store is made up\./)).toBeInTheDocument();
+  });
+
+  it('does not show code on the service page', () => {
+    const { container } = renderPage(FixVibeCodedApps);
+
+    expect(container.querySelectorAll('pre, code')).toHaveLength(0);
   });
 
   it('shows the job search details on the contact page', () => {

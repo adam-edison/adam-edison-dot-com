@@ -11,11 +11,20 @@ test.describe('Fix vibe-coded apps page', () => {
     expect(pageWidth).toBe(375);
   });
 
-  test('should show each code sample with highlighted code', async ({ page }) => {
+  test('should run the scene animations for a visitor without a motion preference', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'no-preference' });
     await page.goto(servicePath);
 
-    const codeSamples = page.locator('figure pre.shiki');
-    await expect(codeSamples).toHaveCount(8);
+    const animationCount = await page.evaluate(() => document.getAnimations().length);
+    expect(animationCount).toBeGreaterThan(0);
+  });
+
+  test('should show still scenes for a visitor who prefers reduced motion', async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: 'reduce' });
+    await page.goto(servicePath);
+
+    const animationCount = await page.evaluate(() => document.getAnimations().length);
+    expect(animationCount).toBe(0);
   });
 
   test('should open the service page from the footer of the home page', async ({ page }) => {
