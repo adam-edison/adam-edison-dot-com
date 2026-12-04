@@ -5,6 +5,20 @@
 [[plugins]]
   package = "@netlify/plugin-nextjs"
 
+# fix-my-ai-vibe-code.com is a domain alias of this site.
+# Every path on the alias moves permanently to the service page.
+[[redirects]]
+  from = "https://fix-my-ai-vibe-code.com/*"
+  to = "https://adamedison.com/services/fix-vibe-coded-apps/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.fix-my-ai-vibe-code.com/*"
+  to = "https://adamedison.com/services/fix-vibe-coded-apps/"
+  status = 301
+  force = true
+
 # Additional caching and compression settings
 [[headers]]
   for = "/_next/static/*"
