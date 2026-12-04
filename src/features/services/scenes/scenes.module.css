@@ -1,0 +1,256 @@
+/*
+ * Each scene part animates from a hidden or moved start to the drawn position.
+ * Each scene finishes within 5 seconds and plays once each time the slide shows.
+ * Without animation, every part shows in the final position of the scene.
+ */
+
+.animated {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.popIn {
+  animation: pop-in 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.slideInLeft {
+  animation: slide-in-left 0.7s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.scribble {
+  transform-origin: 0% 50%;
+  animation: scribble 0.9s ease-in-out both;
+}
+
+.drawLine {
+  stroke-dasharray: 200;
+  animation: draw-line 0.4s ease-out both;
+}
+
+.printReceipt {
+  transform-origin: top center;
+  animation: print-receipt 0.8s ease-out both;
+}
+
+.shake {
+  animation: shake 0.6s ease-in-out both;
+}
+
+.dropIn {
+  animation: drop-in 0.6s ease-in both;
+}
+
+.flyPlane {
+  opacity: 0;
+  animation: fly-plane 1.3s ease-in-out both;
+}
+
+.stamp {
+  animation: stamp 0.35s cubic-bezier(0.2, 0.9, 0.3, 1.3) both;
+}
+
+.toss {
+  opacity: 0;
+  animation: toss 0.9s ease-in both;
+}
+
+.wobble {
+  transform-origin: bottom center;
+  animation: wobble 0.6s ease-in-out both;
+}
+
+.nod {
+  transform-origin: bottom center;
+  animation: nod 0.8s ease-in-out both;
+}
+
+.sparkle {
+  animation: sparkle 0.7s ease-out both;
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes slide-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-320px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scribble {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  15% {
+    transform: rotate(-14deg);
+  }
+  30% {
+    transform: rotate(10deg);
+  }
+  45% {
+    transform: rotate(-12deg);
+  }
+  60% {
+    transform: rotate(8deg);
+  }
+  80% {
+    transform: rotate(-5deg);
+  }
+}
+
+@keyframes draw-line {
+  from {
+    stroke-dashoffset: 200;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes print-receipt {
+  from {
+    transform: scaleY(0);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-7px);
+  }
+  40%,
+  80% {
+    transform: translateX(7px);
+  }
+}
+
+@keyframes drop-in {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fly-plane {
+  0% {
+    opacity: 1;
+    transform: translate(-250px, 30px) rotate(-8deg);
+  }
+  50% {
+    opacity: 1;
+    transform: translate(-125px, -90px) rotate(6deg);
+  }
+  92% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(12deg);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(0, 0) rotate(12deg);
+  }
+}
+
+@keyframes stamp {
+  from {
+    opacity: 0;
+    transform: scale(2.6) rotate(-30deg);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes toss {
+  0% {
+    opacity: 1;
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  40% {
+    opacity: 1;
+    transform: translate(-50px, -80px) rotate(-180deg) scale(0.6);
+  }
+  95% {
+    opacity: 1;
+    transform: translate(-128px, 56px) rotate(-360deg) scale(0.25);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(-128px, 56px) rotate(-360deg) scale(0.25);
+  }
+}
+
+@keyframes wobble {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(-9deg);
+  }
+  50% {
+    transform: rotate(7deg);
+  }
+  75% {
+    transform: rotate(-4deg);
+  }
+}
+
+@keyframes nod {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(8deg);
+  }
+  65% {
+    transform: rotate(-5deg);
+  }
+}
+
+@keyframes sparkle {
+  0% {
+    opacity: 0;
+    transform: scale(0) rotate(-90deg);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.25) rotate(10deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animated {
+    animation: none;
+  }
+}
