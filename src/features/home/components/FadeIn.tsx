@@ -1,12 +1,9 @@
 import { ReactNode, useEffect, useRef, useState } from 'react';
+import { prefersReducedMotion } from '@/shared/prefersReducedMotion';
 import { cn } from '@/shared/utils';
 
 interface FadeInProps {
   children: ReactNode;
-}
-
-function prefersReducedMotion(): boolean {
-  return window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 }
 
 function isBelowScreen(element: HTMLElement): boolean {
