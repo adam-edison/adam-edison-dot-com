@@ -1,4 +1,5 @@
 import { MainHeader } from '@/features/navigation/components/MainHeader';
+import { SiteFooter } from '@/shared/components/layout/SiteFooter';
 import { cn } from '@/shared/utils';
 
 interface PageLayoutProps {
@@ -14,6 +15,7 @@ export function PageLayout({ children, className }: PageLayoutProps) {
       <div className={containerClasses}>
         <MainHeader />
         <main>{children}</main>
+        <SiteFooter />
       </div>
     </div>
   );
