@@ -34,7 +34,7 @@
           "bullets": [
             "Combined Sightengine deepfake detection, an OpenAI API confidence score, and the Anthropic API as a second opinion behind an object-oriented Node.js API on Netlify Functions (AWS Lambda), Supabase, and Postgres",
             "Benchmarked 64 provider and model combinations and 1,409 multi-model lineups on 176 labeled samples, in a harness that uses object-oriented design and SQLite",
-            "Found setups with mean-squared-error scores of 87.7% for images and 96.9% for text at under $0.001 per scan",
+            "Found setups with Brier scores of 0.12 for images and 0.03 for text (lower is better) at under $0.001 per scan",
             "Modeled the product's unit economics with a tested pricing calculator. The most accurate setups needed 8 to 10% of free users to pay, versus 2 to 3% expected, so the product was shelved before launch",
             "Tested with Vitest unit and integration tests and Playwright end-to-end tests, with GitHub Actions for CI and Doppler for secrets"
           ]
