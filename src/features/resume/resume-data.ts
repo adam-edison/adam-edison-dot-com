@@ -17,8 +17,14 @@ export interface Experience {
   technologies: string[];
 }
 
+export interface PersonalProject extends ResumeProject {
+  period: string;
+  technologies: string[];
+}
+
 export const experiences: Experience[] = resumeRecord.experiences;
 export const previousExperience: Experience[] = resumeRecord.previousExperience;
+export const personalProjects: PersonalProject[] = resumeRecord.personalProjects;
 export const professionalSummary = resumeRecord.summary;
 export const education = resumeRecord.education;
 export const skills: Record<string, string[]> = resumeRecord.skills;

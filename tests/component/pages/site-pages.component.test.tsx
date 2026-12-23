@@ -87,6 +87,16 @@ describe('site pages', () => {
     expect(projectNames).toEqual(experiences.flatMap(({ projects }) => projects.map(({ name }) => name)));
   });
 
+  it('shows Run My Day once, under Personal Projects, with its dates', () => {
+    renderPage(Resume);
+
+    const section = screen.getByRole('heading', { level: 2, name: 'Personal Projects' }).closest('section');
+    const names = screen.getAllByText('Run My Day');
+    expect(names).toHaveLength(1);
+    expect(section).toContainElement(names[0]);
+    expect(section).toHaveTextContent('03/2024 to present');
+  });
+
   it('shows the job search details on the contact page', () => {
     renderPage(Contact);
 
