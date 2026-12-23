@@ -7,7 +7,7 @@
     "github": "https://github.com/adam-edison",
     "linkedin": "https://www.linkedin.com/in/adam-edison-software"
   },
-  "summary": "Senior Backend Engineer specializing in Node.js and NestJS, with 10+ years of software engineering experience including 5+ years designing and building REST APIs and microservices, and 5 years in TypeScript. Led company-wide NestJS adoption at Kasa Living and designed the migration from a Java monolith to Node.js microservices at LendPro. Deep API integration experience with enterprise and vendor systems including Stripe, Segment, PointClickCare, and Worxhub. Writes unit and integration tests with Jest, applying test-driven development as the work calls for, plus API contract tests with Playwright and Supertest. Known for leading cross-team engineering improvements, authoring technical specifications, and mentoring engineers on API design and testing.",
+  "summary": "Senior Backend Engineer specializing in Node.js and NestJS, with 10+ years of software engineering experience including 5+ years designing and building REST APIs and microservices, and 5 years in TypeScript. Recommended NestJS at Kasa Living, where it spread from one team to others across the company, and designed the migration from a Java monolith to Node.js microservices at LendPro. Deep API integration experience with enterprise and vendor systems including Stripe, Segment, PointClickCare, and Worxhub. Writes unit and integration tests with Jest, applying test-driven development as the work calls for, plus API contract tests with Playwright and Supertest. Known for leading cross-team engineering improvements, authoring technical specifications, and mentoring engineers on API design and testing.",
   "experiences": [
     {
       "position": "Founder, Lead Full-Stack Developer",
@@ -201,15 +201,6 @@
       "period": "01/2022 to 11/2022",
       "projects": [
         {
-          "name": "NestJS Adoption",
-          "bullets": [
-            "Created the NestJS proof of concept and reference architecture in TypeScript on Node.js",
-            "Trained teams on object-oriented design with dependency injection, modular design, shared DTOs, generic service and response types, validation pipes, and exception filters",
-            "Won adoption by all 6 engineering teams in place of plain Express, after a pilot on 2 teams",
-            "Raised throughput an estimated 50% on the pilot teams, and test coverage from about 40% to 90%"
-          ]
-        },
-        {
           "name": "Quotes API",
           "bullets": [
             "Paired with another engineer to store calculation history in NoSQL (MongoDB) for the versioned Quotes REST API in Express on Node.js, which covered pricing, fees, discount codes, and dynamic room rates",
@@ -225,8 +216,9 @@
           ]
         },
         {
-          "name": "ConfigStore",
+          "name": "Architecture and Shared Tools",
           "bullets": [
+            "Reviewed the company's code in the first month and recommended NestJS to replace a mix of competing architectures. It spread from one team to others across the company, and productivity rose",
             "Developed a shared configuration library for 10+ microservices in one week, working at staff-level scope. Deployments became 50% faster, and runtime configuration errors fell 75%"
           ]
         },
