@@ -27,7 +27,7 @@ Senior Backend Engineer, March 2024 - June 2025
 Trust & Will
 Harrisburg, PA (Remote)
 Online estate planning platform serving over one million customers.
-- Membership Tiers: Replaced one-time payments with three Stripe tiers, migrated existing purchasers, and developed the admin endpoints and UI. Drove a 20% increase in ARR for Q2 2025.
+- Membership Tiers: Replaced one-time payments with three Stripe tiers, migrated existing purchasers, and developed the admin endpoints and UI. Contributed to a 20% increase in ARR for Q2 2025.
 - Analytics Queue Service: Designed a vendor-agnostic queue on AWS SQS and Lambda, and moved marketing data from Klaviyo to Segment. Cut marketing tooling costs by 20%.
 - Deployment: Directed the move to AWS Lambda Layers, which ended deployment failures and cut deployment time by 90%. Ran Docker services on AWS Fargate, monitored with DataDog and CloudWatch.
 - Testing and Standards: Tested the membership and analytics services with Jest and Playwright. Standardized ESLint rules across 13 repos, adopted by all 20 engineers.
