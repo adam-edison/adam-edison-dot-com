@@ -107,7 +107,7 @@ PROJECTS
 
 Run My Day, March 2024 - Present
 An audio-guided assistant that runs your whole day from your calendar.
-- Designed, coded, and deployed the entire app solo, and use it every day
+- Designed and deployed the entire app solo, directing AI coding tools to write the code and reviewing their work. Use it every day.
 - Web App: Developed the app in Expo and React Native, with XState for client state. Designed offline sync that saves each change in SQLite on the device, then sends the changes to the server in order.
 - Spoken Prompts: Prototyped with Next.js, SQLite, the Google Calendar API, and Google text-to-speech. Moved speech to Kokoro, which runs on the user's own device.
 - API and Data: Designed a contract-first TypeScript API on Node.js and Express with oRPC, OpenAPI, and Zod. Stored data in PostgreSQL with Drizzle ORM, row-level security, and encrypted hourly backups.
