@@ -538,6 +538,8 @@
       "GitHub Actions",
       "Bitbucket Pipelines",
       "Jenkins"
-    ]
+    ],
+    "Observability": ["DataDog", "Winston", "Logtail"],
+    "AI Coding Tools": ["Claude Code", "OpenCode"]
   }
 }
