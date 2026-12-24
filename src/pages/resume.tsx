@@ -21,7 +21,7 @@ export default function Resume() {
     <PageLayout>
       <PageHead
         title="Resume - Adam Edison"
-        description="Resume of Adam Edison, Senior Full-Stack Engineer with a backend focus in Harrisburg, PA."
+        description="Resume of Adam Edison, Senior Backend Engineer in Harrisburg, PA."
         path="/resume/"
       />
       <div className="max-w-5xl mx-auto">
