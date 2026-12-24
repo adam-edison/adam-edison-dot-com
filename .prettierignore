@@ -27,3 +27,6 @@ pnpm-lock.yaml
 # OS
 .DS_Store
 Thumbs.db
+
+# Tickets, which the backlog command formats
+backlog
