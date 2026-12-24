@@ -31,6 +31,7 @@ import {
   Table2,
   Volume2,
   Webhook,
+  Workflow,
   Zap
 } from 'lucide-react';
 
@@ -49,6 +50,7 @@ export const conceptIcons: Record<string, LucideIcon> = {
   'AWS SNS': Bell,
   'AWS SQS': ListOrdered,
   Awilix: Blocks,
+  'CI/CD': Workflow,
   DBC: Database,
   'Database Schema Design': Table2,
   Doppler: Lock,
