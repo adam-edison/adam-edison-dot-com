@@ -9,7 +9,7 @@ export default function About() {
     <PageLayout>
       <PageHead
         title="About - Adam Edison"
-        description="How Adam Edison went from tech support and teaching music to backend engineering."
+        description="How Adam Edison went from tech support and teaching music to software engineering."
         path="/about/"
       />
       <div className="max-w-5xl mx-auto flex flex-col md:flex-row gap-8 md:gap-12 items-start">
@@ -19,7 +19,7 @@ export default function About() {
             <p key={paragraph}>{paragraph}</p>
           ))}
           <p>
-            If you have use for an experienced Senior Backend Engineer,{' '}
+            If you have use for an experienced Senior Full-Stack Engineer with a backend focus,{' '}
             <Link href="/contact" className="text-blue-400 hover:text-blue-300 underline">
               send me a message
             </Link>

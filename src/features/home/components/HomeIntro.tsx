@@ -16,8 +16,8 @@ export function HomeIntro() {
       <div className="md:w-1/2 text-center md:text-left">
         <h1 className="text-4xl md:text-5xl font-bold mb-6">Adam Edison</h1>
         <p className="text-lg md:text-xl text-gray-300 leading-relaxed mb-4">
-          Senior Backend Engineer building APIs and microservices with Node.js, TypeScript, NestJS, and AWS. 10+ years
-          in software. Open to new roles.
+          Senior Full-Stack Engineer with a backend focus, building APIs and web apps with Node.js, TypeScript, React,
+          and AWS. 10+ years in software. Open to new roles.
         </p>
         <p className="text-gray-400 mb-8">Harrisburg, PA</p>
         <Link

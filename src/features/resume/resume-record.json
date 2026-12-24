@@ -1,13 +1,13 @@
 {
   "name": "Adam Edison",
-  "headline": "Senior Backend Engineer",
+  "headline": "Senior Full-Stack Engineer with Backend Focus",
   "location": "Harrisburg, PA",
   "links": {
     "site": "https://adamedison.com",
     "github": "https://github.com/adam-edison",
     "linkedin": "https://www.linkedin.com/in/adam-edison-software"
   },
-  "summary": "Senior Backend Engineer specializing in Node.js and NestJS, with 10+ years of software engineering experience including 5+ years designing and building REST APIs and microservices, and 5 years in TypeScript. Recommended NestJS at Kasa Living, where it spread from one team to others across the company, and designed the migration from a Java monolith to Node.js microservices at LendPro. Deep API integration experience with enterprise and vendor systems including Stripe, Segment, PointClickCare, and Worxhub. Writes unit and integration tests with Jest, applying test-driven development as the work calls for, plus API contract tests with Playwright and Supertest. Known for leading cross-team engineering improvements, authoring technical specifications, and mentoring engineers on API design and testing.",
+  "summary": "Senior Full-Stack Engineer with a backend focus in Node.js and TypeScript, and React on the frontend. 10+ years in software engineering, including 5+ years designing and building REST APIs and microservices. Developed Stripe membership tiers with React admin screens at Trust & Will, driving a 20% increase in ARR for Q2 2025. Integrates AI models through the OpenAI and Anthropic APIs. Creator of Run My Day, an audio-guided assistant.",
   "experiences": [
     {
       "position": "Founder, Lead Full-Stack Developer",
@@ -16,56 +16,58 @@
       "period": "04/2023 to 09/2026",
       "projects": [
         {
-          "name": "Is It Human?",
-          "description": "A cross-browser extension that detects AI-generated text and images. Reached alpha.",
+          "name": "Is It Human? Browser Extension",
           "bullets": [
-            "Combined Sightengine deepfake detection, an OpenAI API confidence score, and the Anthropic API as a second opinion behind an object-oriented Node.js API on Netlify Functions (AWS Lambda), Supabase, and Postgres",
-            "Benchmarked 64 provider and model combinations and 1,409 multi-model lineups on 176 labeled samples, in a harness that uses object-oriented design and SQLite",
-            "Found setups with Brier scores of 0.12 for images and 0.03 for text (lower is better) at under $0.001 per scan",
-            "Modeled the product's unit economics with a tested pricing calculator. The most accurate setups needed 8 to 10% of free users to pay, versus 2 to 3% expected, so the product was shelved before launch",
-            "Tested with Vitest unit and integration tests and Playwright end-to-end tests, with GitHub Actions for CI and Doppler for secrets"
+            "Created an extension and a Node.js API that detect AI-generated text and images. Benchmarked 64 AI provider and model combinations, and found accurate setups at under $0.001 per scan."
+          ]
+        },
+        {
+          "name": "Pricing Calculator",
+          "bullets": [
+            "Modeled the costs of Is It Human? at scale with a tested calculator, and shelved the product before launch."
           ]
         },
         {
           "name": "Developer Workflow Assistant",
-          "description": "A command-line suite that automates engineering work for teams using Claude Code and OpenCode.",
           "bullets": [
-            "Wrote typed TypeScript clients for the Linear and GitHub REST APIs, with structured JSON responses from AI agents",
-            "Protected code quality with antagonistic agent quality gates, static analysis, and human-in-the-loop review",
-            "Automated checks with GitHub Actions and Vitest unit and integration tests, with Doppler for secrets"
+            "Created a command-line suite that automates engineering work with Claude Code, OpenCode, and the Linear and GitHub APIs. Added AI agent quality gates, static analysis, and human-in-the-loop review."
           ]
         },
         {
           "name": "Scaled Sources Website",
           "bullets": [
-            "Delivered a pixel-perfect site with Claude Code, Astro, and TypeScript, with 0 ms total blocking time and perfect Lighthouse scores for SEO and Best Practices"
+            "Delivered a pixel-perfect website with 0 ms total blocking time and a perfect Lighthouse SEO score."
+          ]
+        },
+        {
+          "name": "Gaze Mouse Grid",
+          "bullets": [
+            "Created a Python plugin that clicks anywhere on screen with eye tracking and mouth sounds, in under two seconds."
+          ]
+        },
+        {
+          "name": "Testing",
+          "bullets": [
+            "Tested the workflow assistant and the browser extension with Vitest in GitHub Actions, and the extension with Playwright."
           ]
         }
       ],
       "technologies": [
         "TypeScript",
-        "React.js",
         "Node.js",
-        "Express.js",
+        "React",
         "PostgreSQL",
-        "GitHub Actions",
-        "DigitalOcean",
-        "Claude Code",
-        "Astro",
-        "Linear SDK",
-        "GitHub API",
-        "OpenAI API",
-        "Anthropic API",
-        "LLM APIs",
-        "Netlify Functions",
         "Supabase",
         "SQLite",
+        "Netlify Functions (AWS Lambda)",
+        "OpenAI API",
+        "Anthropic API",
+        "Claude Code",
         "OpenCode",
-        "Doppler",
+        "Astro",
         "Vitest",
         "Playwright",
-        "HTML",
-        "CSS"
+        "GitHub Actions"
       ],
       "about": "Software consultancy for developer tools and AI-powered backend services."
     },
@@ -77,56 +79,54 @@
       "projects": [
         {
           "name": "Membership Tiers",
-          "description": "Replaced one-time payments with three membership tiers. Drove a 20% increase in ARR for Q2 2025.",
           "bullets": [
-            "Integrated Stripe subscriptions and webhooks, set the rules for what each tier includes, and migrated existing purchasers",
-            "Developed the Express admin REST endpoints and the React admin UI"
+            "Replaced one-time payments with three Stripe tiers, and migrated existing purchasers. Drove a 20% increase in ARR for Q2 2025."
+          ]
+        },
+        {
+          "name": "Membership Admin Screens",
+          "bullets": [
+            "Developed the React screens and Express endpoints for staff to configure every tier, with permissions and feature limits. Added multi-level filters that group customers for automatic placement in a tier."
           ]
         },
         {
           "name": "Analytics Queue Service",
-          "description": "A vendor-agnostic analytics queue in Node.js and TypeScript on AWS SQS and Lambda.",
           "bullets": [
-            "Designed an adapter pattern with TypeScript interfaces and event schemas, so the team could change analytics vendors without touching the code that sends events",
-            "Moved marketing data from Klaviyo to Segment, which feeds Iterable. Cut marketing tooling costs 20%, made metrics more consistent, and lowered MTU costs by filtering out test users"
+            "Designed a vendor-agnostic queue on AWS SQS and Lambda, and moved marketing data from Klaviyo to Segment. Cut marketing tooling costs by 20%."
           ]
         },
         {
-          "name": "Deployment, Testing, and Standards",
+          "name": "Deployment",
           "bullets": [
-            "Directed the staff engineer to add AWS Lambda Layers to the Serverless Framework deployment, which ended Lambda deployment failures and cut average deployment time by 90%",
-            "Ran Docker services through ECR on AWS Fargate, monitored with DataDog and CloudWatch",
-            "Covered the membership and analytics services with Jest unit tests and Playwright end-to-end tests, plus manual testing in Postman",
-            "Wrote 3 custom ESLint rules and configured 100+ existing rules across 13 repos, adopted by all 20 engineers"
+            "Directed the move to AWS Lambda Layers, which ended deployment failures and cut deployment time by 90%. Ran Docker services on AWS Fargate, monitored with DataDog and CloudWatch."
+          ]
+        },
+        {
+          "name": "Testing and Standards",
+          "bullets": [
+            "Tested the membership and analytics services with Jest and Playwright. Standardized ESLint rules across 13 repos, adopted by all 20 engineers."
           ]
         }
       ],
       "technologies": [
-        "AWS Fargate",
+        "TypeScript",
+        "Node.js",
+        "Express",
+        "React",
         "AWS Lambda",
         "AWS SQS",
-        "AWS CloudWatch",
-        "DataDog",
-        "Node.js",
-        "React.js",
-        "Next.js",
-        "React Query",
-        "Express.js",
-        "JavaScript",
-        "TypeScript",
-        "Docker",
-        "GitHub Actions",
-        "Microservices",
-        "Serverless",
+        "AWS Fargate",
         "AWS ECR",
-        "Jest",
-        "Playwright",
-        "Postman",
+        "AWS CloudWatch",
+        "Serverless Framework",
+        "Docker",
         "Stripe",
-        "MongoDB",
-        "NoSQL"
+        "Segment",
+        "DataDog",
+        "Jest",
+        "Playwright"
       ],
-      "about": "Online estate planning platform serving over one million customers with wills, trusts, and probate services."
+      "about": "Online estate planning platform serving over one million customers."
     },
     {
       "position": "Senior Backend Engineer (Team Lead)",
@@ -136,61 +136,45 @@
       "projects": [
         {
           "name": "Sports Highlight Video Platform",
-          "description": "Let creators add sponsored ad reads and licensed music to Pac-12 sports highlight clips. Designed for 1M+ APM Music tracks and football video from 12 universities.",
           "bullets": [
-            "Architected the platform on Node.js and MongoDB, with 30+ pages of approved specs for 10+ internal RPC API endpoints across APM Music, Pac-12, and WeVideo",
-            "Served as interim project manager for the three integrations, reporting to the CEO. Broke about 10 epics into milestones and tickets for 5 people, with a delivery plan the CEO approved",
-            "As team lead, assigned the platform's React and TypeScript UI, deployed on Vercel, to a senior and a junior engineer working as a pair",
-            "Coached a junior backend engineer through the WeVideo API integration"
+            "Architected a Node.js and MongoDB platform for Pac-12 highlight clips, with 10+ internal API endpoints. Served as interim project manager for the APM Music, Pac-12, and WeVideo integrations."
           ]
         },
         {
-          "name": "Team Leadership and Process",
+          "name": "Team Leadership",
           "bullets": [
-            "Led 4 engineers, owned sprint and workload planning, and resolved emergency customer-analytics issues within 4 hours",
-            "Introduced Agile Scrum, technical specifications, a best-practices guide, and code reviews, which went from 0% to 100% of PRs",
-            "Migrated all 5 engineers and 200+ tickets from Trello to JIRA as administrator",
-            "Lengthened sprints from 1 week to 2, raising uninterrupted development days per sprint from 3 to 8",
-            "Mentored 2 junior developers twice weekly on Git, regular expressions, CORS, and logging, and managed a contractor who tested and documented APIs"
+            "Led 4 engineers, assigned the React UI to a senior-junior pair, mentored junior developers, and managed a contractor. Resolved emergency analytics issues within 4 hours."
+          ]
+        },
+        {
+          "name": "Engineering Process",
+          "bullets": [
+            "Introduced Scrum, technical specs, a best-practices guide, and code review (0% to 100% of PRs). Moved 200+ tickets from Trello to JIRA, and raised uninterrupted development days per sprint from 3 to 8."
           ]
         },
         {
           "name": "Security, Logging, and Testing",
           "bullets": [
-            "Audited backend and frontend application security. Removed all hard-coded API keys, account information, and emails from Git, and stopped logs from sending full requests and responses to a third party",
-            "Replaced the logging system with Winston and Logtail, saving $10K per month",
-            "Added Jest unit tests, focused Playwright end-to-end tests on features, and used Postman for manual testing. Eliminated a sign-in step that failed 80% of the time"
+            "Removed all hard-coded API keys from Git, and saved $10K per month on logging. Added Jest unit tests, and eliminated a test sign-in step that failed 80% of the time."
           ]
         }
       ],
       "technologies": [
-        "AWS Fargate",
-        "AWS Lambda",
-        "AWS SQS",
-        "AWS CloudWatch",
-        "DataDog",
-        "Node.js",
-        "Nest.js",
-        "Next.js",
-        "React.js",
-        "Express.js",
-        "JavaScript",
         "TypeScript",
+        "Node.js",
+        "Express",
+        "NestJS",
+        "React",
+        "Next.js",
         "MongoDB",
-        "NoSQL",
-        "ElasticSearch",
-        "Docker",
-        "GitHub Actions",
-        "Microservices",
-        "Serverless",
+        "Elasticsearch",
         "Heroku",
         "Vercel",
-        "DigitalOcean",
-        "Jest",
-        "Playwright",
-        "Postman",
+        "GitHub Actions",
         "Winston",
-        "Logtail"
+        "Logtail",
+        "Jest",
+        "Playwright"
       ],
       "about": "Platform connecting content creators with advertisers."
     },
@@ -203,57 +187,48 @@
         {
           "name": "Quotes API",
           "bullets": [
-            "Paired with another engineer to store calculation history in NoSQL (MongoDB) for the versioned Quotes REST API in Express on Node.js, which covered pricing, fees, discount codes, and dynamic room rates",
-            "Cut website checkout time by 90% by ending a full price recalculation on every discount code or stay change"
+            "Cut website checkout time by 90% by storing calculation history in MongoDB, which ended a full price recalculation on every change."
           ]
         },
         {
           "name": "Credit Card Authorization and Payments",
           "bullets": [
-            "Designed the Stripe API integration for pre-stay card authorization and capture, and wrote its technical spec and OpenAPI contract in Stoplight",
-            "Led 2 engineers as they added multi-guest billing, company billing, and UI improvements",
-            "Implemented the Payments API, reducing billing errors by an estimated 50% and improving the accounting team's efficiency"
+            "Designed the Stripe integration and implemented the Payments API, cutting billing errors by an estimated 50%. Led 2 engineers who added multi-guest billing, company billing, and UI improvements."
           ]
         },
         {
-          "name": "Architecture and Shared Tools",
+          "name": "NestJS Adoption",
           "bullets": [
-            "Reviewed the company's code in the first month at the team lead's request, and recommended NestJS to replace a mix of competing architectures, resulting in org-wide adoption and a clear rise in developer output",
-            "Developed a shared configuration library for 10+ microservices in one week, working at staff-level scope. Cut deployment errors from configuration by an estimated 75%"
+            "Recommended NestJS, which the whole engineering org adopted in place of competing architectures."
+          ]
+        },
+        {
+          "name": "ConfigStore Library",
+          "bullets": [
+            "Created a configuration library for 10+ microservices, cutting related deployment errors by an estimated 75%."
           ]
         },
         {
           "name": "Deployment, Testing, and Documentation",
           "bullets": [
-            "Deployed Lambda services with the Serverless Framework and long-running services on AWS Fargate",
-            "Tested with Jest unit and database integration tests, Supertest contract tests, and Postman, with Docker for local MongoDB",
-            "Contributed OpenAPI documentation in Stoplight for 15+ Quotes and Payments endpoints used by 2 teams"
+            "Deployed services on AWS Lambda and Fargate, and tested with Jest and Supertest. Contributed OpenAPI documentation for 15+ endpoints used by 2 teams."
           ]
         }
       ],
       "technologies": [
-        "JavaScript",
         "TypeScript",
         "Node.js",
-        "Express.js",
-        "Nest.js",
+        "NestJS",
+        "Express",
         "MongoDB",
-        "AWS CDK",
-        "Serverless",
+        "Stripe",
         "AWS Lambda",
         "AWS Fargate",
-        "AWS EC2",
-        "Microservices",
+        "Serverless Framework",
         "Docker",
-        "GitHub Actions",
-        "JIRA",
-        "Jest",
         "OpenAPI",
-        "Postman",
-        "Stoplight",
-        "Supertest",
-        "Stripe",
-        "NoSQL"
+        "Jest",
+        "Supertest"
       ],
       "about": "Hospitality booking platform for tech-enabled short-term rentals across 100+ properties."
     },
@@ -266,53 +241,42 @@
       "projects": [
         {
           "name": "PointClickCare Integration",
-          "description": "Real-time resident updates for 5+ communities. Replaced a monthly CSV import that failed 4 out of 5 times, and kept a customer that had planned to leave.",
           "bullets": [
-            "Architected the event-driven integration with AWS API Gateway, SNS, SQS, and Lambda over an object-oriented Java Spring MVC and SQL Server middle tier with bearer token auth",
-            "Drained the vendor's event queue into an SQS ingest queue with dead-letter handling",
-            "Deployed the Lambda functions, Lambda Layers, and API Gateway with AWS CDK, tested locally with AWS SAM and in Postman",
-            "Developed the internal Node.js REST API that let administrators search facilities and link or create residents from patients"
+            "Architected a real-time integration on AWS, replacing an import that failed 4 out of 5 times. Deployed it with AWS CDK, and developed a Node.js API for administrators to find, link, and create residents."
           ]
         },
         {
           "name": "Worxhub Integration",
           "bullets": [
-            "Delivered real-time maintenance work orders through a Node.js and Express integration with the versioned Worxhub REST API, with API key auth, structured errors, and retries",
-            "Decreased resolution time by 40% by replacing emailed maintenance requests"
+            "Integrated the Worxhub REST API with Node.js and Express for real-time work orders, cutting maintenance resolution time by 40%."
           ]
         },
         {
-          "name": "Testing and Documentation",
+          "name": "Integration Testing",
           "bullets": [
-            "Authored a Bitbucket Pipelines workflow for Node.js and AWS Lambda with a Docker test database. Introduced the first integration tests to the codebase, and a second repo adopted the workflow",
-            "Spearheaded integration testing of database interactions, delivering the major calendar event unrolling procedure 25% faster",
-            "Mentored engineers on integration testing with Mocha and Chai for Node.js and JUnit5 for Java. 4 senior engineers and 1 junior engineer adopted it on their own, including for the largest customer's rollout",
-            "Documented 2 major features with OpenAPI in Swagger and technical specs, so backend and frontend engineers could work in parallel",
-            "Delivered work in both Kanban and Agile on a 10-engineer team"
+            "Introduced the first integration tests, in a Bitbucket pipeline that a second repo adopted. Mentored 5 engineers who adopted integration testing, and delivered a major calendar procedure 25% faster."
+          ]
+        },
+        {
+          "name": "Documentation and Process",
+          "bullets": [
+            "Documented 2 major features with OpenAPI and specs, so backend and frontend engineers could work in parallel. Worked in both Kanban and Agile on a 10-engineer team."
           ]
         }
       ],
       "technologies": [
-        "Java",
-        "JavaScript",
         "Node.js",
-        "Express.js",
-        "AWS CDK",
-        "AWS SAM",
+        "Express",
+        "Java",
+        "Spring MVC",
+        "SQL Server",
         "AWS Lambda",
         "AWS API Gateway",
         "AWS SNS",
         "AWS SQS",
-        "AWS EC2",
-        "Spring MVC",
+        "AWS CDK",
         "Docker",
-        "MS SQL Server",
-        "Microservices",
-        "BitBucket",
-        "JIRA",
         "OpenAPI",
-        "Swagger",
-        "Postman",
         "Mocha",
         "Chai",
         "JUnit"
@@ -328,38 +292,22 @@
         {
           "name": "Node.js Platform Migration",
           "bullets": [
-            "Designed the move from an unreliable Java monolith to Node.js microservices in Express, Docker, and PostgreSQL, including kiosk integrations",
-            "Specified APIs, data models, translation layers, error handling, and horizontal scaling with failover",
-            "Tested new API endpoints with Postman during development"
+            "Designed the move from a Java monolith to microservices with Express, Docker, and PostgreSQL. Specified the APIs, data models, error handling, and horizontal scaling with failover."
           ]
         },
         {
-          "name": "Engineering Standards and Training",
+          "name": "Build Process",
+          "bullets": ["Cut Java Ant build time by 60%, saving 1 hour of developer time daily."]
+        },
+        {
+          "name": "Standards and Training",
           "bullets": [
-            "Overhauled the Java Ant build, reducing build time by 60% and saving 1 hour of developer time daily",
-            "Contributed to formal standards for code review, static analysis, testing, deployment, and security",
-            "Co-led and co-authored a 1-day OWASP and SANS web application security training for the 5-engineer team",
-            "Created a 2-week test-driven development course with Jest, and recommended Udemy React.js courses"
+            "Contributed to standards for code review, static analysis, testing, deployment, and security. Co-led a 1-day OWASP and SANS security training, and created a 2-week test-driven development course."
           ]
         }
       ],
-      "technologies": [
-        "Java",
-        "Ant",
-        "Docker",
-        "JavaScript",
-        "React.js",
-        "Node.js",
-        "Express.js",
-        "Microservices",
-        "PostgreSQL",
-        "Jest",
-        "Postman",
-        "HTML",
-        "CSS",
-        "Linux"
-      ],
-      "about": "Point-of-sale financing platform that lets retail customers apply from an iPad or self-service kiosk."
+      "technologies": ["Node.js", "Express", "PostgreSQL", "Docker", "Java", "Ant", "Jest", "Postman"],
+      "about": "Point-of-sale financing platform for retail customers."
     },
     {
       "position": "Senior Software Engineer",
@@ -370,30 +318,23 @@
       "projects": [
         {
           "name": "LIN Application",
-          "description": "A health plan enrollment web application.",
           "bullets": [
-            "Implemented fixes, features, and architecture changes in an object-oriented Java backend with a Bootstrap UI and DBC database",
-            "Converted the legacy UI to responsive jQuery and Bootstrap",
-            "Brought the JSF1.2 code closer to industry standards for UI/UX, security, and long-term maintenance",
-            "Completed a Spring Boot and Maven proof of concept for the LIN migration, with test-driven development and automated feature testing"
+            "Developed fixes, features, and architecture changes in Java for a health plan enrollment application. Converted the UI to responsive jQuery and Bootstrap, and brought the JSF code closer to industry standards."
           ]
         },
         {
           "name": "Security and Compliance",
           "bullets": [
-            "Resolved 100% of high-priority security concerns from annual external audits, protecting sensitive patient health information (PHI)",
-            "Developed a Java command-line application to compare and synchronize 500+ external HIPAA code-set updates, ensuring regulatory compliance"
+            "Resolved 100% of high-priority security concerns from annual external audits. Developed a Java tool that synchronized 500+ HIPAA code-set updates."
           ]
         },
         {
-          "name": "Infrastructure",
-          "bullets": [
-            "Worked in a single-tenant deployment environment with Java EE and Linux virtual servers",
-            "Introduced GitLab for version control and became its Community Server Administrator"
-          ]
+          "name": "Version Control",
+          "bullets": ["Introduced GitLab, and became its server administrator."]
         }
       ],
-      "technologies": ["Java", "Spring Boot", "Maven", "JSF", "Bootstrap", "jQuery", "DBC", "Apache Tomcat", "GitLab"]
+      "technologies": ["Java", "Spring Boot", "Maven", "JSF", "Java EE", "jQuery", "Bootstrap", "GitLab", "Linux"],
+      "about": "Health plan enrollment software."
     }
   ],
   "previousExperience": [
@@ -446,13 +387,11 @@
       "period": "03/2024 to present",
       "description": "An audio-guided assistant that runs your whole day from your calendar.",
       "bullets": [
-        "Designed, coded, and deployed the entire app solo, and use it every day",
-        "Started as a Notion API productivity app in 2024, then prototyped the spoken prompts in 2025 with Next.js, SQLite, the Google Calendar API, and the Google Journey TTS API",
-        "Moved speech to Kokoro, which runs on the user's own device, in an Expo and React Native web app with XState for client state and Workbox for offline use",
-        "Designed a contract-first TypeScript API with oRPC, OpenAPI, and Zod on Node.js and Express, with Awilix dependency injection and rate limiting",
-        "Stored data in PostgreSQL through Drizzle ORM migrations, with row-level security, Better Auth sign-in, and encrypted hourly backups on Docker Compose",
-        "Tested with Vitest, Jest, React Native Testing Library, Supertest, Testcontainers, Playwright, and Maestro, with every pull request checked in GitHub Actions",
-        "Added Pino structured logs, Sentry error tracking, Doppler secrets, and secret scanning"
+        "Designed and deployed the entire app solo, directing AI coding tools to write the code and reviewing their work. Use it every day.",
+        "Web App: Developed the app in Expo and React Native, with XState for client state. Designed offline sync that saves each change in SQLite on the device, then sends the changes to the server in order.",
+        "Spoken Prompts: Prototyped with Next.js, SQLite, the Google Calendar API, and Google text-to-speech. Moved speech to Kokoro, which runs on the user's own device.",
+        "API and Data: Designed a contract-first TypeScript API on Node.js and Express with oRPC, OpenAPI, and Zod. Stored data in PostgreSQL with Drizzle ORM, row-level security, and encrypted hourly backups.",
+        "Testing and Operations: Checked every pull request with unit, integration, and end-to-end tests in GitHub Actions. Added Pino logs, Sentry error tracking, Doppler secrets, and secret scanning."
       ],
       "technologies": [
         "TypeScript",
@@ -486,60 +425,12 @@
       ]
     }
   ],
-  "education": "Bachelor of Science in Chemical Engineering, Carnegie Mellon University (Pittsburgh, PA), with supplementary studies in Music",
+  "education": "Bachelor of Science in Chemical Engineering, Carnegie Mellon University (Pittsburgh, PA), with supplementary studies in Music\nAI System Design Bootcamp, LevelUp Labs. In progress, expected January 2027. Topics: AI agents, context engineering, tools and MCP, vector databases, RAG, and evals.",
   "skills": {
-    "Languages": ["JavaScript", "TypeScript", "SQL", "Java", "HTML", "CSS", "Visual Basic", "C++"],
-    "Frameworks/Libraries": [
-      "Node.js",
-      "Express",
-      "Nest.js",
-      "React",
-      "Next.js",
-      "React Query",
-      "Spring MVC",
-      "Serverless",
-      "Jest",
-      "Mocha",
-      "Supertest",
-      "JUnit",
-      "Chai"
-    ],
-    "APIs": ["OpenAI API", "Anthropic API", "LLM APIs", "Linear SDK", "GitHub API"],
-    "Databases": ["PostgreSQL", "MySQL", "MongoDB (NoSQL)", "ElasticSearch", "MS SQL Server", "Oracle SQL / PL SQL"],
-    "Cloud/Infrastructure": [
-      "AWS EC2",
-      "AWS ECR",
-      "AWS Fargate",
-      "AWS Lambda",
-      "AWS API Gateway",
-      "AWS SQS",
-      "AWS SNS",
-      "AWS IAM",
-      "AWS CloudWatch",
-      "AWS SAM",
-      "Docker",
-      "Apache Tomcat"
-    ],
-    "Specializations": [
-      "Object-Oriented Design",
-      "REST API",
-      "Event-Driven API",
-      "Microservices Architecture",
-      "Database Schema Design",
-      "RESTful API-first Design"
-    ],
-    "Deployment and CI/CD": [
-      "AWS CDK",
-      "Serverless",
-      "Docker",
-      "DigitalOcean",
-      "Heroku",
-      "Vercel",
-      "GitHub Actions",
-      "Bitbucket Pipelines",
-      "Jenkins"
-    ],
-    "Observability": ["DataDog", "Winston", "Logtail"],
-    "AI Coding Tools": ["Claude Code", "OpenCode"]
+    "Languages": ["TypeScript", "JavaScript", "Python", "SQL", "Java", "HTML", "CSS"],
+    "Backend": ["Node.js", "NestJS", "Express", "REST APIs", "Microservices", "Event-Driven APIs"],
+    "Frontend": ["React", "React Native", "Next.js", "Expo"],
+    "Cloud and data": ["AWS", "Docker", "PostgreSQL", "MongoDB"],
+    "AI": ["OpenAI API", "Anthropic API", "Claude Code", "OpenCode"]
   }
 }

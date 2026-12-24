@@ -23,8 +23,8 @@ export default function Home({ tools }: HomeProps) {
   return (
     <PageLayout>
       <PageHead
-        title="Adam Edison - Senior Backend Engineer"
-        description="Senior Backend Engineer building APIs and microservices with Node.js, TypeScript, NestJS, and AWS. 10+ years in software. Open to new roles."
+        title="Adam Edison - Senior Full-Stack Engineer"
+        description="Senior Full-Stack Engineer with a backend focus, building APIs and web apps with Node.js, TypeScript, React, and AWS. 10+ years in software. Open to new roles."
         path="/"
       />
       <BouncingGreeting />

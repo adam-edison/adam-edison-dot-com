@@ -9,6 +9,7 @@ import Contact from '@/pages/contact';
 import HomePage from '@/pages/index';
 import Projects from '@/pages/projects';
 import GazeMouseGrid from '@/pages/projects/gaze-mouse-grid';
+import { Education } from '@/features/resume/components/Education';
 import Resume from '@/pages/resume';
 
 vi.mock('next/router', () => ({ useRouter: () => ({ push: vi.fn() }) }));
@@ -74,10 +75,22 @@ describe('site pages', () => {
     );
   });
 
-  it('links the resume page to the new PDF', () => {
+  it('shows each education entry in a separate paragraph', () => {
+    render(<Education education={'Degree, First School\nBootcamp, Second School'} />);
+
+    expect(screen.getByText('Degree, First School')).toBeInTheDocument();
+    expect(screen.getByText('Bootcamp, Second School')).toBeInTheDocument();
+  });
+
+  it('links the resume page to the PDF, Word, and text downloads', () => {
     renderPage(Resume);
 
-    expect(screen.getByRole('link', { name: 'Download PDF' })).toHaveAttribute('href', '/adam-edison-resume.pdf');
+    const links = screen.getAllByRole('link', { name: /^Download/ });
+    expect(links.map((link) => [link.textContent, link.getAttribute('href')])).toEqual([
+      ['Download PDF', '/adam-edison-resume.pdf'],
+      ['Download Word', '/adam-edison-resume.docx'],
+      ['Download text', '/adam-edison-resume.txt']
+    ]);
   });
 
   it('groups the resume bullets under project headings', () => {

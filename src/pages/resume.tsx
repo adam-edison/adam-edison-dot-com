@@ -6,7 +6,7 @@ import { PreviousExperience } from '@/features/resume/components/PreviousExperie
 import { PersonalProjects } from '@/features/resume/components/PersonalProjects';
 import { Education } from '@/features/resume/components/Education';
 import { Skills } from '@/features/resume/components/Skills';
-import { DownloadButton } from '@/features/resume/components/DownloadButton';
+import { DownloadLinks } from '@/features/resume/components/DownloadLinks';
 import {
   experiences,
   skills,
@@ -21,7 +21,7 @@ export default function Resume() {
     <PageLayout>
       <PageHead
         title="Resume - Adam Edison"
-        description="Resume of Adam Edison, Senior Backend Engineer in Harrisburg, PA."
+        description="Resume of Adam Edison, Senior Full-Stack Engineer with a backend focus in Harrisburg, PA."
         path="/resume/"
       />
       <div className="max-w-5xl mx-auto">
@@ -32,7 +32,7 @@ export default function Resume() {
         <PersonalProjects projects={personalProjects} />
         <Education education={education} />
         <Skills skills={skills} />
-        <DownloadButton />
+        <DownloadLinks />
       </div>
     </PageLayout>
   );
