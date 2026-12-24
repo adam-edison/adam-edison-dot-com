@@ -219,7 +219,7 @@
           "name": "Architecture and Shared Tools",
           "bullets": [
             "Reviewed the company's code in the first month at the team lead's request, and recommended NestJS to replace a mix of competing architectures, resulting in org-wide adoption and a clear rise in developer output",
-            "Developed a shared configuration library for 10+ microservices in one week, working at staff-level scope. Deployments became 50% faster, and runtime configuration errors fell 75%"
+            "Developed a shared configuration library for 10+ microservices in one week, working at staff-level scope. Cut deployment errors from configuration by an estimated 75%"
           ]
         },
         {
