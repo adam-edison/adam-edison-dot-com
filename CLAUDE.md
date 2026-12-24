@@ -6,6 +6,10 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 This is a Next.js-based personal portfolio website for adamedison.com using the Pages Router architecture. The site includes API routes for contact form functionality and is deployed on Netlify.
 
+## Tickets
+
+The tickets are in the `backlog` folder. Run `backlog task list --plain` to see them, and change them only with the `backlog` command. Ticket IDs start with `WEB-`. This repository is public, so do not put private details in a ticket.
+
 ## Development Commands
 
 ```bash
