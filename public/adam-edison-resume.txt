@@ -1,5 +1,5 @@
 Adam Edison
-Senior Backend Engineer
+Senior Full-Stack Engineer with Backend Focus
 Harrisburg, PA
 https://adamedison.com
 https://github.com/adam-edison
@@ -7,7 +7,7 @@ https://www.linkedin.com/in/adam-edison-software
 
 SUMMARY
 
-Senior Backend Engineer specializing in Node.js and TypeScript on AWS. 10+ years in software engineering, including 5+ years designing and building REST APIs and microservices. Known for vendor integrations such as Stripe and PointClickCare, cross-team engineering improvements, and mentoring.
+Senior Full-Stack Engineer with a backend focus in Node.js and TypeScript, and React on the frontend. 10+ years in software engineering, including 5+ years designing and building REST APIs and microservices. Developed Stripe membership tiers with React admin screens at Trust & Will, driving a 20% increase in ARR for Q2 2025. Integrates AI models through the OpenAI and Anthropic APIs. Creator of Run My Day, an audio-guided assistant.
 
 EXPERIENCE
 
@@ -17,16 +17,18 @@ Harrisburg, PA (Remote)
 Software consultancy for developer tools and AI-powered backend services.
 - Is It Human? Browser Extension: Created an extension and a Node.js API that detect AI-generated text and images. Benchmarked 64 AI provider and model combinations, and found accurate setups at under $0.001 per scan.
 - Pricing Calculator: Modeled the costs of Is It Human? at scale with a tested calculator, and shelved the product before launch.
-- Developer Workflow Assistant: Created a command-line suite that automates engineering work with AI agents, the Linear API, and the GitHub API. Added agent quality gates, static analysis, and human-in-the-loop review.
+- Developer Workflow Assistant: Created a command-line suite that automates engineering work with Claude Code, OpenCode, and the Linear and GitHub APIs. Added AI agent quality gates, static analysis, and human-in-the-loop review.
 - Scaled Sources Website: Delivered a pixel-perfect website with 0 ms total blocking time and a perfect Lighthouse SEO score.
-- Testing: Tested both products with Vitest in GitHub Actions, and the browser extension with Playwright.
-- Technologies: TypeScript, Node.js, PostgreSQL, Supabase, SQLite, Netlify Functions (AWS Lambda), OpenAI API, Anthropic API, Claude Code, Vitest, Playwright, GitHub Actions
+- Gaze Mouse Grid: Created a Python plugin that clicks anywhere on screen with eye tracking and mouth sounds, in under two seconds.
+- Testing: Tested the workflow assistant and the browser extension with Vitest in GitHub Actions, and the extension with Playwright.
+- Technologies: TypeScript, Node.js, React, PostgreSQL, Supabase, SQLite, Netlify Functions (AWS Lambda), OpenAI API, Anthropic API, Claude Code, OpenCode, Astro, Vitest, Playwright, GitHub Actions
 
 Senior Backend Engineer, March 2024 - June 2025
 Trust & Will
 Harrisburg, PA (Remote)
 Online estate planning platform serving over one million customers.
-- Membership Tiers: Replaced one-time payments with three Stripe tiers, migrated existing purchasers, and developed the admin endpoints and UI. Drove a 20% increase in ARR for Q2 2025.
+- Membership Tiers: Replaced one-time payments with three Stripe tiers, and migrated existing purchasers. Drove a 20% increase in ARR for Q2 2025.
+- Membership Admin Screens: Developed the React screens and Express endpoints for staff to configure every tier, with permissions and feature limits. Added multi-level filters that group customers for automatic placement in a tier.
 - Analytics Queue Service: Designed a vendor-agnostic queue on AWS SQS and Lambda, and moved marketing data from Klaviyo to Segment. Cut marketing tooling costs by 20%.
 - Deployment: Directed the move to AWS Lambda Layers, which ended deployment failures and cut deployment time by 90%. Ran Docker services on AWS Fargate, monitored with DataDog and CloudWatch.
 - Testing and Standards: Tested the membership and analytics services with Jest and Playwright. Standardized ESLint rules across 13 repos, adopted by all 20 engineers.
@@ -106,16 +108,20 @@ PROJECTS
 Run My Day, March 2024 - Present
 An audio-guided assistant that runs your whole day from your calendar.
 - Designed, coded, and deployed the entire app solo, and use it every day
-- Spoken Prompts: Prototyped with Next.js, SQLite, the Google Calendar API, and Google text-to-speech. Moved speech to Kokoro, which runs on the user's own device, in an Expo web app that works offline.
+- Web App: Developed the app in Expo and React Native, with XState for client state. Designed offline sync that saves each change in SQLite on the device, then sends the changes to the server in order.
+- Spoken Prompts: Prototyped with Next.js, SQLite, the Google Calendar API, and Google text-to-speech. Moved speech to Kokoro, which runs on the user's own device.
 - API and Data: Designed a contract-first TypeScript API on Node.js and Express with oRPC, OpenAPI, and Zod. Stored data in PostgreSQL with Drizzle ORM, row-level security, and encrypted hourly backups.
 - Testing and Operations: Checked every pull request with unit, integration, and end-to-end tests in GitHub Actions. Added Pino logs, Sentry error tracking, Doppler secrets, and secret scanning.
 
 EDUCATION
 
 Bachelor of Science in Chemical Engineering, Carnegie Mellon University (Pittsburgh, PA), with supplementary studies in Music
+AI System Design Bootcamp, LevelUp Labs. In progress, expected January 2027. Topics: AI agents, context engineering, tools and MCP, vector databases, RAG, and evals.
 
 SKILLS
 
-Languages: TypeScript, JavaScript, SQL, Java
+Languages: TypeScript, JavaScript, Python, SQL, Java, HTML, CSS
 Backend: Node.js, NestJS, Express, REST APIs, Microservices, Event-Driven APIs
+Frontend: React, React Native, Next.js, Expo
 Cloud and data: AWS, Docker, PostgreSQL, MongoDB
+AI: OpenAI API, Anthropic API, Claude Code, OpenCode

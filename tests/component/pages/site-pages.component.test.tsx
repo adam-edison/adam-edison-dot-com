@@ -9,6 +9,7 @@ import Contact from '@/pages/contact';
 import HomePage from '@/pages/index';
 import Projects from '@/pages/projects';
 import GazeMouseGrid from '@/pages/projects/gaze-mouse-grid';
+import { Education } from '@/features/resume/components/Education';
 import Resume from '@/pages/resume';
 
 vi.mock('next/router', () => ({ useRouter: () => ({ push: vi.fn() }) }));
@@ -72,6 +73,13 @@ describe('site pages', () => {
       'src',
       'https://www.youtube-nocookie.com/embed/0RdPpYgEkDo'
     );
+  });
+
+  it('shows each education entry in a separate paragraph', () => {
+    render(<Education education={'Degree, First School\nBootcamp, Second School'} />);
+
+    expect(screen.getByText('Degree, First School')).toBeInTheDocument();
+    expect(screen.getByText('Bootcamp, Second School')).toBeInTheDocument();
   });
 
   it('links the resume page to the PDF, Word, and text downloads', () => {

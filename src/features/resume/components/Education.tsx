@@ -7,7 +7,11 @@ interface EducationProps {
 export function Education({ education }: EducationProps) {
   return (
     <ResumeSection title="Education">
-      <p className="border-l-2 border-gray-800 pl-6 text-gray-300">{education}</p>
+      <div className="border-l-2 border-gray-800 pl-6 space-y-3 text-gray-300">
+        {education.split('\n').map((entry) => (
+          <p key={entry}>{entry}</p>
+        ))}
+      </div>
     </ResumeSection>
   );
 }
