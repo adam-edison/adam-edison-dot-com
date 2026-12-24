@@ -258,7 +258,7 @@ The project includes `SearchEngineOptimization.md` with comprehensive SEO guidel
 
 - Uses Pages Router architecture (not App Router)
 - Path aliases configured (`@/*` maps to `./src/*`)
-- Resume PDF available in `/public/adam-edison-resume.pdf`
+- The resume downloads are `adam-edison-resume.pdf`, `.docx`, and `.txt` in `/public`
 - Run `npm run lint` to check for code quality issues
 - Run `npm run format` to auto-format code before commits
 

@@ -74,10 +74,15 @@ describe('site pages', () => {
     );
   });
 
-  it('links the resume page to the new PDF', () => {
+  it('links the resume page to the PDF, Word, and text downloads', () => {
     renderPage(Resume);
 
-    expect(screen.getByRole('link', { name: 'Download PDF' })).toHaveAttribute('href', '/adam-edison-resume.pdf');
+    const links = screen.getAllByRole('link', { name: /^Download/ });
+    expect(links.map((link) => [link.textContent, link.getAttribute('href')])).toEqual([
+      ['Download PDF', '/adam-edison-resume.pdf'],
+      ['Download Word', '/adam-edison-resume.docx'],
+      ['Download text', '/adam-edison-resume.txt']
+    ]);
   });
 
   it('groups the resume bullets under project headings', () => {
