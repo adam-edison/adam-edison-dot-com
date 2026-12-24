@@ -113,6 +113,8 @@
         "Node.js",
         "Express",
         "React",
+        "Next.js",
+        "MongoDB",
         "AWS Lambda",
         "AWS SQS",
         "AWS Fargate",
@@ -124,7 +126,8 @@
         "Segment",
         "DataDog",
         "Jest",
-        "Playwright"
+        "Playwright",
+        "GitHub Actions"
       ],
       "about": "Online estate planning platform serving over one million customers."
     },
@@ -242,7 +245,7 @@
         {
           "name": "PointClickCare Integration",
           "bullets": [
-            "Architected a real-time integration on AWS, replacing an import that failed 4 out of 5 times. Deployed it with AWS CDK, and developed a Node.js API for administrators to find, link, and create residents."
+            "Architected a real-time integration on AWS, replacing an import that failed 4 out of 5 times and keeping a company at risk of leaving. Developed a Node.js API for admins to find, link, and create residents."
           ]
         },
         {
@@ -431,6 +434,7 @@
     "Backend": ["Node.js", "NestJS", "Express", "REST APIs", "Microservices", "Event-Driven APIs"],
     "Frontend": ["React", "React Native", "Next.js", "Expo"],
     "Cloud and data": ["AWS", "Docker", "PostgreSQL", "MongoDB"],
+    "Operations": ["CI/CD", "GitHub Actions", "DataDog", "Winston", "Logtail"],
     "AI": ["OpenAI API", "Anthropic API", "Claude Code", "OpenCode"]
   }
 }

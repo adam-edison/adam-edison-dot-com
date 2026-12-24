@@ -32,7 +32,7 @@ Online estate planning platform serving over one million customers.
 - Analytics Queue Service: Designed a vendor-agnostic queue on AWS SQS and Lambda, and moved marketing data from Klaviyo to Segment. Cut marketing tooling costs by 20%.
 - Deployment: Directed the move to AWS Lambda Layers, which ended deployment failures and cut deployment time by 90%. Ran Docker services on AWS Fargate, monitored with DataDog and CloudWatch.
 - Testing and Standards: Tested the membership and analytics services with Jest and Playwright. Standardized ESLint rules across 13 repos, adopted by all 20 engineers.
-- Technologies: TypeScript, Node.js, Express, React, AWS (Lambda, SQS, Fargate, ECR, CloudWatch), Serverless Framework, Docker, Stripe, Segment, DataDog, Jest, Playwright
+- Technologies: TypeScript, Node.js, Express, React, Next.js, MongoDB, AWS (Lambda, SQS, Fargate, ECR, CloudWatch), Serverless Framework, Docker, Stripe, Segment, DataDog, Jest, Playwright, GitHub Actions
 
 Senior Backend Engineer (Team Lead), February 2023 - April 2023
 Curastory
@@ -59,7 +59,7 @@ Senior Software Engineer, August 2019 - January 2022
 Uniguest (formerly Touchtown)
 Pittsburgh, PA (Remote)
 Resident engagement and communication platform for senior living communities.
-- PointClickCare Integration: Architected a real-time integration on AWS, replacing an import that failed 4 out of 5 times. Deployed it with AWS CDK, and developed a Node.js API for administrators to find, link, and create residents.
+- PointClickCare Integration: Architected a real-time integration on AWS, replacing an import that failed 4 out of 5 times and keeping a company at risk of leaving. Developed a Node.js API for admins to find, link, and create residents.
 - Worxhub Integration: Integrated the Worxhub REST API with Node.js and Express for real-time work orders, cutting maintenance resolution time by 40%.
 - Integration Testing: Introduced the first integration tests, in a Bitbucket pipeline that a second repo adopted. Mentored 5 engineers who adopted integration testing, and delivered a major calendar procedure 25% faster.
 - Documentation and Process: Documented 2 major features with OpenAPI and specs, so backend and frontend engineers could work in parallel. Worked in both Kanban and Agile on a 10-engineer team.
@@ -124,4 +124,5 @@ Languages: TypeScript, JavaScript, Python, SQL, Java, HTML, CSS
 Backend: Node.js, NestJS, Express, REST APIs, Microservices, Event-Driven APIs
 Frontend: React, React Native, Next.js, Expo
 Cloud and data: AWS, Docker, PostgreSQL, MongoDB
+Operations: CI/CD, GitHub Actions, DataDog, Winston, Logtail
 AI: OpenAI API, Anthropic API, Claude Code, OpenCode
