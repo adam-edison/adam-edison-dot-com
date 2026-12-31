@@ -7,7 +7,7 @@
     "github": "https://github.com/adam-edison",
     "linkedin": "https://www.linkedin.com/in/adam-edison-software"
   },
-  "summary": "Senior Backend Engineer specializing in Node.js and TypeScript on AWS. 10+ years in software engineering, including 5+ years designing and building REST APIs and microservices. Known for vendor integrations such as Stripe and PointClickCare, cross-team engineering improvements, and mentoring.",
+  "summary": "Senior Backend Engineer specializing in Node.js and TypeScript on AWS. 10+ years in software engineering, including 5+ years designing and building REST APIs and microservices. Cut marketing tooling costs by 20% at Trust & Will, and logging costs by $10K per month at Curastory. Known for vendor integrations such as Stripe and PointClickCare, cross-team engineering improvements, and mentoring.",
   "experiences": [
     {
       "position": "Founder, Lead Full-Stack Developer",
@@ -77,7 +77,7 @@
         {
           "name": "Membership Tiers",
           "bullets": [
-            "Replaced one-time payments with three Stripe tiers, migrated existing purchasers, and developed the admin endpoints and UI. Contributed to a 20% increase in ARR for Q2 2025."
+            "Designed a dynamic membership system in which staff define each tier's price, permissions and limits, and connected the tiers to Stripe. Contributed to a 20% increase in ARR for Q2 2025."
           ]
         },
         {
